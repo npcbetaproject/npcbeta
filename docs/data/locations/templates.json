@@ -1438,5 +1438,22 @@
     "flavour": "Soap and hot linen scent the damp air as water runs steadily along a stone drain. Wooden paddles knock against the troughs, and clothespins click whenever the breeze pulls at the drying lines.",
     "discovery": "One unclaimed sheet bears a repeated pattern of rust-coloured marks; when folded along its creases, they form a rough street map with a single doorway circled.",
     "readAloud": "Steam rises from copper wash kettles beside wooden troughs, while lines of sheets and work clothes sway above baskets piled with wet linen."
+  },
+  {
+    "id": "sawmill",
+    "name": "Sawmill",
+    "description": "A water-powered timber yard where logs are hauled, sawn into beams and planks, stacked to season and sold for local building and repair.",
+    "settings": [
+      "village",
+      "town",
+      "wilderness"
+    ],
+    "condition": "maintained",
+    "image": "images/locations/sawmill-location.webp",
+    "imageAlt": "Painterly fantasy sawmill with a waterwheel, vertical frame saw, log bed, stacked planks and a stone-lined millrace.",
+    "publishedAt": "2026-11-28T09:12:56-05:00",
+    "flavour": "Water rushes through the millrace beneath the steady thump of the rising saw frame. The air smells of wet bark and fresh-cut pine, and pale sawdust clings to every damp surface.",
+    "discovery": "One beam in the seasoning stack bears a row of plugged auger holes; prying out the plugs reveals a narrow hollow packed with folded account slips.",
+    "readAloud": "A broad waterwheel turns beside an open timber shed, driving a vertical saw above a log bed crowded with fresh sawdust."
   }
 ]
