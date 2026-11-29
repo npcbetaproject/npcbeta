@@ -1455,5 +1455,22 @@
     "flavour": "Water rushes through the millrace beneath the steady thump of the rising saw frame. The air smells of wet bark and fresh-cut pine, and pale sawdust clings to every damp surface.",
     "discovery": "One beam in the seasoning stack bears a row of plugged auger holes; prying out the plugs reveals a narrow hollow packed with folded account slips.",
     "readAloud": "A broad waterwheel turns beside an open timber shed, driving a vertical saw above a log bed crowded with fresh sawdust."
+  },
+  {
+    "id": "brickworks",
+    "name": "Brickworks",
+    "description": "An open work yard where clay is mixed, pressed into wooden moulds, dried beneath shelters and fired in a brick kiln for local construction.",
+    "settings": [
+      "village",
+      "town",
+      "city"
+    ],
+    "condition": "maintained",
+    "image": "images/locations/brickworks-location.webp",
+    "imageAlt": "Painterly fantasy brickworks with a smoke-dark kiln, clay pit, wooden moulding tables, barrows, drying shelters and rows of red-brown bricks.",
+    "publishedAt": "2026-11-29T08:56:40-05:00",
+    "flavour": "Warm clay scents the air while grit crunches underfoot between the drying racks. From the kiln comes a low furnace roar, followed by the sharp clack of bricks being stacked.",
+    "discovery": "Several finished bricks carry a shallow thumbprint crossed by the same three scratches; following the marked pieces through the stacks leads to a sealed hollow containing a rolled delivery ledger.",
+    "readAloud": "Rows of unfired bricks dry beneath low timber shelters beside moulding tables and a smoke-dark kiln."
   }
 ]
