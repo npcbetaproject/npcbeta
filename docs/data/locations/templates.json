@@ -1472,5 +1472,22 @@
     "flavour": "Warm clay scents the air while grit crunches underfoot between the drying racks. From the kiln comes a low furnace roar, followed by the sharp clack of bricks being stacked.",
     "discovery": "Several finished bricks carry a shallow thumbprint crossed by the same three scratches; following the marked pieces through the stacks leads to a sealed hollow containing a rolled delivery ledger.",
     "readAloud": "Rows of unfired bricks dry beneath low timber shelters beside moulding tables and a smoke-dark kiln."
+  },
+  {
+    "id": "dovecote",
+    "name": "Dovecote",
+    "description": "A freestanding nesting house where pigeons are sheltered and raised for eggs, meat, feathers and manure.",
+    "settings": [
+      "village",
+      "town",
+      "wilderness"
+    ],
+    "condition": "maintained",
+    "image": "images/locations/dovecote-location.webp",
+    "imageAlt": "Painterly fantasy dovecote with a round stone nesting house, timber-shingle roof, open nesting niches, pigeons, grain baskets, wattle fencing and a small hand cart.",
+    "publishedAt": "2026-11-30T09:17:14-05:00",
+    "flavour": "Pigeons coo from the nesting niches while wings beat softly beneath the shingled roof. Damp straw, grain and wet stone scent the yard, where loose feathers stir across the mud.",
+    "discovery": "One nesting niche has been freshly sealed with clay; scraping it away reveals a narrow compartment containing a waxed packet of unsigned messages.",
+    "readAloud": "A low round stone dovecote stands behind a woven fence, its open doorway revealing rows of straw-lined nesting niches."
   }
 ]
