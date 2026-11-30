@@ -1,5 +1,84 @@
 [
   {
+    "id": "pennel-dustwick",
+    "slug": "pennel-dustwick",
+    "name": "Pennel Dustwick",
+    "ancestry": "Halfling",
+    "role": "Excavation lamp keeper",
+    "group": "townsfolk",
+    "subtitle": "Light for the lower survey halls",
+    "summary": "Pennel tends the lamps used by a survey crew working through ancient dungeon ruins and welcomes newcomers with cheerful practical advice. An oil crate has gone missing just before the crew’s planned descent into the lower halls.",
+    "tableNote": "Offer to check a visitor’s lamp, ask about their journey and explain one useful habit with delighted enthusiasm. Say, “Welcome down! Put your lamp here and tell me where you are headed. We will see you properly lit.” He is initially friendly, helpful and talkative.",
+    "personality": "Initially friendly and eager to help; proud of reliable equipment, generous with newcomers and inclined to turn a simple inspection into a lively conversation.",
+    "motivations": "Keep the survey crew properly equipped, find the missing oil without blaming someone unfairly and earn enough steady work to maintain a small workshop of his own.",
+    "adventureHook": "Pennel asks the party to trace a crate marked with his lamp symbol before the crew enters the lower dungeon halls. Its delivery tally lists the old storeroom, but a porter remembers moving supplies away from a leaking ceiling toward a dry guardroom. The party can follow that route, compare the crew’s tallies or arrange to postpone the survey while Pennel checks the remaining lamps. The crate is intact behind stacked survey poles; nobody has stolen it. Recovering it and agreeing on clearer storage marks earns a welcoming expedition contact and help maintaining ordinary lamps.",
+    "locationIds": [
+      "forgotten-storeroom",
+      "guardroom",
+      "cistern-chamber"
+    ],
+    "locationFit": [
+      "Ancient dungeon survey camps",
+      "Ruined storeroom supply benches",
+      "Lower-hall expedition staging areas"
+    ],
+    "roleCategoryIds": [
+      "workers-services"
+    ],
+    "locationFitCategoryIds": [
+      "dungeons-ruins"
+    ],
+    "tags": [
+      "quest-giver"
+    ],
+    "imageAlt": "Smiling adult halfling excavation lamp keeper with warm reddish-brown skin, brown eyes and short black curls, wearing an ochre work vest over a dark blue shirt and holding a small hooded lantern below his face in an ancient stone dungeon supply alcove.",
+    "portraitKey": "pennel-dustwick",
+    "portraitFit": "contain",
+    "image": "images/characters/pennel-dustwick.webp",
+    "tokenImage": "images/tokens/pennel-dustwick-token.webp",
+    "publishedAt": "2026-11-29T22:00:01-05:00"
+  },
+  {
+    "id": "sella-gloamvein",
+    "slug": "sella-gloamvein",
+    "name": "Sella Gloamvein",
+    "ancestry": "Elf",
+    "role": "Ruin expedition medic",
+    "group": "townsfolk",
+    "subtitle": "A stolen remedy with a ransom price",
+    "summary": "Sella works as a medic for expeditions entering ancient dungeon ruins and mocks anyone who questions her fees. She has stolen a prepared remedy for a dungeon curse and demands an expedition’s recovered treasure before returning it to the afflicted crew.",
+    "tableNote": "Rest a hand on your closed satchel, dismiss objections with a short laugh and repeat the price. Say, “You found the treasure. You can find my fee. Until then, keep your hands off my bag.” She is initially hostile, arrogant and openly contemptuous.",
+    "personality": "Initially hostile and mocking; capable of careful medical work but willing to exploit people who depend on it, and quick to call deliberate cruelty a professional entitlement.",
+    "motivations": "Take the expedition’s best finds without sharing its risks and finance a private practice through the ransom. She knows the remedy belongs to the crew and that withholding it prolongs their suffering.",
+    "adventureHook": "An expedition porter asks the party to recover the crew’s remedy after enchanted dust in the lower ruins begins turning their hands to stone. GM secret: Sella removed the prepared counter-charm from the communal supply chest and hid it in her red satchel, then claimed the chest arrived empty. A signed packing list and the porter’s earlier inventory contradict her account. The party can secure the satchel, confront her with witnesses or bargain for the remedy while arranging help for the crew. Its sealed containers carry the expedition healer’s instructions; the party need not invent a treatment. Sella offers to surrender it if her theft is kept quiet, but returning the crew’s property and preserving the records can stop the extortion and prevent her repeating it with another expedition.",
+    "locationIds": [
+      "ritual-chamber",
+      "forgotten-storeroom",
+      "dungeon-prison-cells"
+    ],
+    "locationFit": [
+      "Ancient dungeon expedition infirmaries",
+      "Ruined ritual-hall survey camps",
+      "Lower-ruin supply stations"
+    ],
+    "roleCategoryIds": [
+      "faith-healing",
+      "underworld"
+    ],
+    "locationFitCategoryIds": [
+      "dungeons-ruins"
+    ],
+    "tags": [
+      "antagonist"
+    ],
+    "imageAlt": "Scornful adult elf ruin expedition medic with pale olive skin, green eyes, pointed ears and ash-gray hair in a compact braid, wearing a dark teal coat and cream collar with a red leather medical satchel in an ancient dungeon camp.",
+    "portraitKey": "sella-gloamvein",
+    "portraitFit": "contain",
+    "image": "images/characters/sella-gloamvein.webp",
+    "tokenImage": "images/tokens/sella-gloamvein-token.webp",
+    "publishedAt": "2026-11-29T22:00:00-05:00"
+  },
+  {
     "id": "marwen-stonepace",
     "slug": "marwen-stonepace",
     "name": "Marwen Stonepace",
