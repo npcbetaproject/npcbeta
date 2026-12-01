@@ -31,6 +31,8 @@ window.NPC_PORTRAITS = Object.freeze({
   "calder-venn": "images/characters/calder-venn.webp",
   "ketta-honeyglass": "images/characters/ketta-honeyglass.webp",
   ...window.NPC_PORTRAITS,
+  "tikka-bottlefern": "images/characters/tikka-bottlefern.webp",
+  "ulvren-blackchalk": "images/characters/ulvren-blackchalk.webp",
   "pennel-dustwick": "images/characters/pennel-dustwick.webp",
   "sella-gloamvein": "images/characters/sella-gloamvein.webp",
   "marwen-stonepace": "images/characters/marwen-stonepace.webp",
