@@ -1489,5 +1489,22 @@
     "flavour": "Pigeons coo from the nesting niches while wings beat softly beneath the shingled roof. Damp straw, grain and wet stone scent the yard, where loose feathers stir across the mud.",
     "discovery": "One nesting niche has been freshly sealed with clay; scraping it away reveals a narrow compartment containing a waxed packet of unsigned messages.",
     "readAloud": "A low round stone dovecote stands behind a woven fence, its open doorway revealing rows of straw-lined nesting niches."
+  },
+  {
+    "id": "livestock-market",
+    "name": "Livestock Market",
+    "description": "An open trading ground where farmers and drovers buy and sell cattle, sheep, goats and working animals from fenced pens.",
+    "settings": [
+      "village",
+      "town",
+      "city"
+    ],
+    "condition": "maintained",
+    "image": "images/locations/livestock-market-location.webp",
+    "imageAlt": "Painterly fantasy livestock market with timber pens of sheep, goats and cattle, a saddled mule, striped weighing canopy, watering trough, feed baskets and a hand cart.",
+    "publishedAt": "2026-12-01T08:42:53-05:00",
+    "flavour": "Lowing cattle and bleating goats mingle with the creak of wet rails and cart wheels. The air smells of trampled straw, damp wool and grain scattered around the feed baskets.",
+    "discovery": "One mule carries a fresh ownership brand burned over an older mark; rubbing the soot with oil reveals the previous symbol beneath.",
+    "readAloud": "Timber pens divide a muddy market ground crowded with sheep, goats, cattle and a saddled mule beneath a striped weighing canopy."
   }
 ]
