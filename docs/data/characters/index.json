@@ -1,5 +1,84 @@
 [
   {
+    "id": "pellra-shadepin",
+    "slug": "pellra-shadepin",
+    "name": "Pellra Shadepin",
+    "ancestry": "Gnome",
+    "role": "Parasol repairer",
+    "group": "townsfolk",
+    "subtitle": "Clear the square without tearing the canopy",
+    "summary": "Pellra repairs sunshades at an open-air marketplace and snaps at strangers who crowd her work. A broad parasol awaiting a new hinge blocks the route reserved for an approaching procession.",
+    "tableNote": "Guard your tools with an elbow, look critically at anyone reaching for the canopy and demand a practical answer. Say, “Hands off the ribs. Can you hold that pole steady, or are you here to bend it?” She is initially hostile, defensive and impatient.",
+    "personality": "Initially hostile and suspicious of careless help; exacting about her craft, fair about payment and willing to listen when someone asks how to assist.",
+    "motivations": "Move the parasol without damaging its fragile ribs, finish the promised repair and keep both her customer and the procession organizers from blaming the other.",
+    "adventureHook": "Pellra asks the party to help arrange a clear work space before the procession reaches the market square. The parasol cannot fold until its replacement hinge is fitted, and a neighboring fruit seller has room behind the stall but needs the loading gap kept open. The party can negotiate shared use of that space, ask the organizers for a brief pause or help hold the canopy while Pellra fits the hinge where it stands. She supplies cloth ties and accepts rescheduling the repair if no safe move is available. A solution that protects the canopy and everyone’s access earns a skilled market contact, though her thanks remain curt.",
+    "locationIds": [
+      "market-square",
+      "courtyard",
+      "general-store"
+    ],
+    "locationFit": [
+      "Open-air market repair pitches",
+      "Market procession routes",
+      "Shared stall loading gaps"
+    ],
+    "roleCategoryIds": [
+      "merchants-crafters"
+    ],
+    "locationFitCategoryIds": [
+      "settlements"
+    ],
+    "tags": [
+      "quest-giver"
+    ],
+    "imageAlt": "Defensive adult gnome parasol repairer with freckled brown skin, gray eyes, rounded ears and reddish curls secured with plain pins, wearing a saffron blouse and plum work apron and holding a small parasol hinge beneath a broad market parasol.",
+    "portraitKey": "pellra-shadepin",
+    "portraitFit": "contain",
+    "image": "images/characters/pellra-shadepin.webp",
+    "tokenImage": "images/tokens/pellra-shadepin-token.webp",
+    "publishedAt": "2026-12-01T22:00:01-05:00"
+  },
+  {
+    "id": "dornel-smallscale",
+    "slug": "dornel-smallscale",
+    "name": "Dornel Smallscale",
+    "ancestry": "Dwarf",
+    "role": "Market scale inspector",
+    "group": "townsfolk",
+    "subtitle": "Artisans missing into a model city",
+    "summary": "Dornel inspects traders’ scales at an open-air market, treating visitors as routine appointments. He uses an enchanted balance to shrink selected artisans and confines them inside the model city hidden in his inspection cabinet.",
+    "tableNote": "Check a weight while visitors speak, record an appointment and describe objections as delays in a procedure. Say, “Place your tool on the pan. Your inspection is scheduled; your opinion is not required.” He is initially indifferent, professional and bored.",
+    "personality": "Initially indifferent, precise and absorbed in orderly work; he values a flawless model more than the freedom of the people forced to build it and calmly rationalizes their captivity as a commission.",
+    "motivations": "Complete a working miniature city and win a prestigious civic-model commission that will make his name remembered. Years of anonymous model work have left him craving recognition; he knowingly steals other artisans’ labor rather than accept the limits of his own skill.",
+    "adventureHook": "A market stallholder asks the party to find a craftworker who vanished after Dornel offered a free tool inspection. GM secret: a balanced tool and his inspection seal shrink its owner into the cabinet’s miniature streets. He plans to present the finished city to civic patrons after adding a glassworker to his captives. His inspector’s license brings victims willingly, a paid assistant arranges appointments, and clockwork porters guard the cabinet. His weakness is his insistence that every measure remain publicly verifiable: a brass master weight sits openly on the balance, sustaining the enchantment. Removing it ends the binding and returns every captive unharmed to full size on the inspection mat outside the cabinet. The party can question the assistant, hear the tiny artisans through a ventilation grille or inspect the public calibration before the next appointment. Dornel offers a place in his proposed workshop for silence, but securing the weight, protecting the freed artisans’ accounts and exposing his false inspections can end the scheme. He can be offered an honest model commission only after releasing the captives; admiration alone does not excuse their confinement.",
+    "locationIds": [
+      "market-square",
+      "general-store",
+      "private-residence"
+    ],
+    "locationFit": [
+      "Open-air market inspection tents",
+      "Market calibration tables",
+      "Inspector’s rolling workshop"
+    ],
+    "roleCategoryIds": [
+      "military-authority",
+      "underworld"
+    ],
+    "locationFitCategoryIds": [
+      "settlements"
+    ],
+    "tags": [
+      "antagonist"
+    ],
+    "imageAlt": "Detached older dwarf market scale inspector with sandy-brown skin, blue-gray eyes and a neatly plaited red beard streaked with gray, wearing a dark green inspection coat and holding a brass balance with a master weight beside a closed wooden cabinet at an outdoor market.",
+    "portraitKey": "dornel-smallscale",
+    "portraitFit": "contain",
+    "image": "images/characters/dornel-smallscale.webp",
+    "tokenImage": "images/tokens/dornel-smallscale-token.webp",
+    "publishedAt": "2026-12-01T22:00:00-05:00"
+  },
+  {
     "id": "tikka-bottlefern",
     "slug": "tikka-bottlefern",
     "name": "Tikka Bottlefern",
