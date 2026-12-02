@@ -1506,5 +1506,22 @@
     "flavour": "Lowing cattle and bleating goats mingle with the creak of wet rails and cart wheels. The air smells of trampled straw, damp wool and grain scattered around the feed baskets.",
     "discovery": "One mule carries a fresh ownership brand burned over an older mark; rubbing the soot with oil reveals the previous symbol beneath.",
     "readAloud": "Timber pens divide a muddy market ground crowded with sheep, goats, cattle and a saddled mule beneath a striped weighing canopy."
+  },
+  {
+    "id": "wayside-shrine",
+    "name": "Wayside Shrine",
+    "description": "A small roadside place of devotion where travellers leave offerings, light lamps and ask for safe passage.",
+    "settings": [
+      "village",
+      "town",
+      "wilderness"
+    ],
+    "condition": "maintained",
+    "image": "images/locations/wayside-shrine-location.webp",
+    "imageAlt": "Painterly fantasy wayside shrine beneath an old tree with clay oil lamps, herb offerings, faded ribbons, bronze bells, mossy stones and a muddy country road.",
+    "publishedAt": "2026-12-02T09:19:33-05:00",
+    "flavour": "Beeswax, damp moss and crushed herbs scent the still air around the offering ledge. Thin bells chime from the branches whenever the breeze stirs the faded ribbons.",
+    "discovery": "Beneath one clay lamp lies a folded strip of oiled cloth marked with three road symbols and a recent date, though the wick above it has never been burned.",
+    "readAloud": "A weathered stone shrine stands beneath a spreading tree beside the road, its shallow alcove crowded with clay lamps, ribbons and small offerings."
   }
 ]
