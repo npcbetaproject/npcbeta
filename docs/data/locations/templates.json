@@ -1523,5 +1523,22 @@
     "flavour": "Beeswax, damp moss and crushed herbs scent the still air around the offering ledge. Thin bells chime from the branches whenever the breeze stirs the faded ribbons.",
     "discovery": "Beneath one clay lamp lies a folded strip of oiled cloth marked with three road symbols and a recent date, though the wick above it has never been burned.",
     "readAloud": "A weathered stone shrine stands beneath a spreading tree beside the road, its shallow alcove crowded with clay lamps, ribbons and small offerings."
+  },
+  {
+    "id": "falconry-mews",
+    "name": "Falconry Mews",
+    "description": "A noble estate shelter where hunting hawks and falcons are housed, trained and equipped for the field.",
+    "settings": [
+      "town",
+      "city",
+      "wilderness"
+    ],
+    "condition": "maintained",
+    "image": "images/locations/falconry-mews-location.webp",
+    "imageAlt": "Painterly fantasy falconry mews with hunting falcons on weathered perches, timber bird bays, leather jesses, brass bells, lure lines and feather-care tools in a wet stone yard.",
+    "publishedAt": "2026-12-03T08:27:18-05:00",
+    "flavour": "Wingbeats stir loose feathers across the paving while bells and tether rings give small metallic chimes. The air smells of straw, rain-dark wood and raw meat kept in a lidded chest.",
+    "discovery": "One perch bears two different sets of jess marks; beneath its base, a narrow compartment holds a rolled message tied with a falconer’s knot.",
+    "readAloud": "Open-fronted timber bays line a stone-walled yard, with hunting falcons perched beside leather jesses, lure lines and feed boxes."
   }
 ]
