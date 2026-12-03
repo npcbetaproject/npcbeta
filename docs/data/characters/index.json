@@ -1,5 +1,84 @@
 [
   {
+    "id": "tamrik-slatepetal",
+    "slug": "tamrik-slatepetal",
+    "name": "Tamrik Slatepetal",
+    "ancestry": "Goblin",
+    "role": "Votive tile painter",
+    "group": "townsfolk",
+    "subtitle": "One tile, two family stories",
+    "summary": "Tamrik paints donated tiles for a shrine wall and treats interruptions as another item on his work list. Two pilgrims claim the same old tile, which he has set aside until its ownership can be settled.",
+    "tableNote": "Keep mixing a paint while visitors explain themselves, then ask for one useful detail at a time. Say, “The tile can wait. Which mark on its back can you describe?” He is initially indifferent, busy and matter-of-fact.",
+    "personality": "Initially indifferent and absorbed in his work; patient with evidence, sparing with reassurance and unwilling to mistake a loud claim for a sound one.",
+    "motivations": "Finish the shrine’s new wall panel without taking someone’s keepsake, hear both claimants fairly and preserve the original marks beneath his new decoration.",
+    "adventureHook": "Tamrik asks the party to help hear two adult pilgrims who each recognize a donated tile as a family keepsake. One recalls a chipped blue corner; the other describes a maker’s stamp on its reverse. Both details are present, and an old donor’s note suggests the tile passed between their families as a wedding gift. The party can ask permission to examine that note, invite the pilgrims to compare their accounts or arrange a meeting with the donor. Tamrik offers to paint a new replacement for the shrine and will keep the disputed tile loose until its owners agree where it belongs. A shared dedication, a returned keepsake or simply postponing its use can all resolve the immediate problem; he does not demand a verdict to meet his deadline.",
+    "locationIds": [
+      "chapel",
+      "wayside-shrine",
+      "courtyard"
+    ],
+    "locationFit": [
+      "Shrine workshop benches",
+      "Temple votive walls",
+      "Pilgrim courtyards"
+    ],
+    "roleCategoryIds": [
+      "merchants-crafters"
+    ],
+    "locationFitCategoryIds": [
+      "settlements"
+    ],
+    "tags": [
+      "quest-giver"
+    ],
+    "imageAlt": "Adult goblin tile painter with olive-green skin, amber eyes, long pointed ears and short dark curls, wearing a russet tunic and blue paint-stained apron, holding a small painted tile below his face at a shrine workshop.",
+    "portraitKey": "tamrik-slatepetal",
+    "portraitFit": "contain",
+    "image": "images/characters/tamrik-slatepetal.webp",
+    "tokenImage": "images/tokens/tamrik-slatepetal-token.webp",
+    "publishedAt": "2026-12-02T22:00:01-05:00"
+  },
+  {
+    "id": "kerra-hollowhymn",
+    "slug": "kerra-hollowhymn",
+    "name": "Kerra Hollowhymn",
+    "ancestry": "Orc",
+    "role": "Shrine choir tutor",
+    "group": "townsfolk",
+    "subtitle": "A rehearsal meant to open the vault",
+    "summary": "Kerra tutors a shrine choir with sharp corrections and little patience for visitors. She has hidden a vault-opening refrain in the next rehearsal and plans to steal the winter relief fund while the singers perform.",
+    "tableNote": "Tap a plain tuning fork against the music stand, stop an interruption with a raised hand and demand a reason for the delay. Say, “If you have business, state it between verses. The choir is working.” She is initially hostile, defensive and openly impatient.",
+    "personality": "Initially hostile toward interruptions, exacting about music and quick to challenge criticism; she values the choir’s skill but treats its trust as a tool for her own theft.",
+    "motivations": "Steal enough of the shrine’s winter relief fund to buy a private teaching room and escape dependence on patrons. She resents years of precarious commissions but knowingly chooses to take money promised to people facing the cold.",
+    "adventureHook": "A shrine steward asks the party to investigate a new passage in the evening rehearsal after the donation vault’s lock clicks during practice. GM secret: Kerra copied a disused opening chant from the shrine’s old service book and disguised it as a vocal exercise. The unsuspecting adult singers will perform it while she slips through the side vestry with an empty instrument case. The party can compare the rehearsal sheets with the old book, speak privately with singers or ask the steward to watch the vault during a short test. Removing the added passage prevents the opening; the steward can also disable the chant-responsive latch with its ordinary key before rehearsal. Kerra keeps the copied chant and a receipt for the teaching room in her music folio. Confronted with witnesses, she offers to abandon the theft if allowed to keep teaching elsewhere, but protecting the fund and the singers does not require accepting that bargain. The choir is unaware of her plan and need not be blamed or publicly accused.",
+    "locationIds": [
+      "chapel",
+      "wayside-shrine",
+      "courtyard"
+    ],
+    "locationFit": [
+      "Shrine choir rehearsals",
+      "Temple side vestries",
+      "Sanctuary music rooms"
+    ],
+    "roleCategoryIds": [
+      "hospitality-entertainment",
+      "underworld"
+    ],
+    "locationFitCategoryIds": [
+      "settlements"
+    ],
+    "tags": [
+      "antagonist"
+    ],
+    "imageAlt": "Adult orc shrine choir tutor with deep brown-green skin, dark eyes, short lower tusks and black hair tied in a low bun, wearing an indigo teaching robe with a rust-red sash and holding a plain tuning fork beside a wooden music stand.",
+    "portraitKey": "kerra-hollowhymn",
+    "portraitFit": "contain",
+    "image": "images/characters/kerra-hollowhymn.webp",
+    "tokenImage": "images/tokens/kerra-hollowhymn-token.webp",
+    "publishedAt": "2026-12-02T22:00:00-05:00"
+  },
+  {
     "id": "pellra-shadepin",
     "slug": "pellra-shadepin",
     "name": "Pellra Shadepin",
