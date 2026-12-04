@@ -1540,5 +1540,21 @@
     "flavour": "Wingbeats stir loose feathers across the paving while bells and tether rings give small metallic chimes. The air smells of straw, rain-dark wood and raw meat kept in a lidded chest.",
     "discovery": "One perch bears two different sets of jess marks; beneath its base, a narrow compartment holds a rolled message tied with a falconer’s knot.",
     "readAloud": "Open-fronted timber bays line a stone-walled yard, with hunting falcons perched beside leather jesses, lure lines and feed boxes."
+  },
+  {
+    "id": "courier-relay-station",
+    "name": "Courier Relay Station",
+    "description": "A maintained roadside post where official messengers exchange tired mounts, sort dispatches and continue along the trade route.",
+    "settings": [
+      "town",
+      "wilderness"
+    ],
+    "condition": "maintained",
+    "image": "images/locations/courier-relay-station-location.webp",
+    "imageAlt": "Painterly fantasy courier relay station with a low timber relay house, fresh horses beneath an open shelter, dispatch satchels, a route pennant, water trough and muddy trade road.",
+    "publishedAt": "2026-12-04T08:52:40-05:00",
+    "flavour": "Hooves stamp against packed earth while harness buckles and tether rings clink beneath the awning. Sweat, saddle soap and damp straw scent the air as wind snaps a narrow route pennant above the yard.",
+    "discovery": "One dispatch satchel bears a freshly replaced seal; beneath the wax, the original fastening has been cut and carefully stitched closed.",
+    "readAloud": "A low timber relay house stands beside the road, with fresh horses tied beneath an open shelter and sealed dispatch satchels arranged on a loading bench."
   }
 ]
