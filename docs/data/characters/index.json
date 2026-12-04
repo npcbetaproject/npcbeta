@@ -1,5 +1,85 @@
 [
   {
+    "id": "orrath-slatewing",
+    "slug": "orrath-slatewing",
+    "name": "Orrath Slatewing",
+    "ancestry": "Gargoyle",
+    "role": "Estate roof sentinel",
+    "group": "townsfolk",
+    "subtitle": "A roof walk closed for good reason",
+    "summary": "Orrath guards a noble estate’s roof walk with a stone scowl and curt challenges. Storm damage has loosened its parapet, and he refuses to let guests cross until a mason can inspect it.",
+    "tableNote": "Fold your wings tightly, put a claw over the roof-door latch and demand a practical reason to enter. Say, “Your invitation does not mend stone. Tell me who is checking the parapet.” He is initially hostile, defensive and suspicious.",
+    "personality": "Initially hostile and quick to challenge rank or entitlement; conscientious about the people below his post, literal about safety promises and willing to accept a sound inspection plan.",
+    "motivations": "Keep guests and servants clear of falling stone, get the parapet assessed and retain a useful place in the household after years spent mistaken for an ornament.",
+    "adventureHook": "A household steward asks the party to resolve a standoff before guests assemble for a rooftop reception. Orrath points out fresh cracks and a loose coping stone above the courtyard; a mason’s access ladder is locked in the stable yard. The party can find the keyholder, arrange an inspection from the secured inner landing or persuade the steward to move the reception into the great hall. Orrath offers to hold the roof door and warn workers below while the mason assesses the damage, and accepts relocation without insisting on an immediate repair. If strangers force the door or pull away the temporary braces, he bars the passage with his stone body and uses claws and beating wings to drive them back; he lets retreating people leave. A witnessed inspection and agreed closure end the confrontation without requiring anyone to destroy or deceive him.",
+    "locationIds": [
+      "great-hall",
+      "courtyard",
+      "stables"
+    ],
+    "locationFit": [
+      "Noble estate roof walks",
+      "Household roof-door landings",
+      "Estate reception courts"
+    ],
+    "roleCategoryIds": [
+      "military-authority"
+    ],
+    "locationFitCategoryIds": [
+      "castles-estates"
+    ],
+    "tags": [
+      "quest-giver"
+    ],
+    "imageAlt": "Animated slate-gray gargoyle estate sentinel with a broad carved face, amber eyes, short swept-back horns, pointed stone ears and tightly folded batlike wings, wearing a burgundy household sash with a plain brass clasp on a noble roof landing.",
+    "portraitKey": "orrath-slatewing",
+    "portraitFit": "contain",
+    "image": "images/characters/orrath-slatewing.webp",
+    "tokenImage": "images/tokens/orrath-slatewing-token.webp",
+    "publishedAt": "2026-12-03T22:00:01-05:00"
+  },
+  {
+    "id": "sareth-goldriddle",
+    "slug": "sareth-goldriddle",
+    "name": "Sareth Goldriddle",
+    "ancestry": "Sphinx",
+    "role": "Court oath examiner",
+    "group": "townsfolk",
+    "subtitle": "A warm welcome to a false hearing",
+    "summary": "Sareth welcomes petitioners to a noble court’s oath chamber with patient questions and flattering reassurance. She secretly strips selected witnesses of the memories that could defeat her patron’s claim to succession.",
+    "tableNote": "Offer a comfortable seat, praise a witness’s care and explain each question in a warm, helpful voice. Say, “Take your time, dear guest. We shall make certain the court understands you.” She is initially friendly and encouraging.",
+    "personality": "Initially friendly, attentive and generous with reassurance; proud of orderly hearings but willing to erase inconvenient testimony while presenting herself as its protector.",
+    "motivations": "Place the patron who rescued her from a ruined sanctuary in power and secure a permanent court office. She mistakes personal gratitude for a duty to control the succession, knowing that the witnesses have not consented to lose their memories.",
+    "adventureHook": "An adult petitioner asks the party for help after a witness leaves Sareth’s private hearing unable to recall the estate’s earlier succession agreement. GM secret: her altered oath asks speakers to yield the memory behind any contested answer. Their recollections collect in a gilded oath disc beneath her forepaw while she sends the court a misleading transcript. A patron’s secretary selects witnesses, household guards enforce the hearing schedule, and the patron promises Sareth a permanent office. Her contradiction is her insistence that every oath be heard in full by all parties: reading her complete altered wording aloud before a public hearing reveals the concealed surrender clause and lets the party demand its removal. The original agreement survives in the household archive, and discarded transcript drafts name the targeted witnesses. Removing the disc from her carved hearing plinth and turning it face down releases the stored memories to their owners without revealing them to bystanders. The party can secure the archive copy, bring an independent witness or recover the disc before another hearing. Sareth offers a private restoration in exchange for silence, but only returning every memory and preserving the original testimony ends the scheme. If someone seizes the disc or threatens her patron, she blocks the chamber with her lion body and attacks with claws and wings; presenting the patron’s written promise alongside evidence of the harm can also force a negotiation about her loyalty.",
+    "locationIds": [
+      "great-hall",
+      "private-residence",
+      "gatehouse"
+    ],
+    "locationFit": [
+      "Royal court oath chambers",
+      "Noble succession hearings",
+      "Household archive antechambers"
+    ],
+    "roleCategoryIds": [
+      "scholars-magic",
+      "military-authority",
+      "underworld"
+    ],
+    "locationFitCategoryIds": [
+      "castles-estates"
+    ],
+    "tags": [
+      "antagonist"
+    ],
+    "imageAlt": "Friendly adult sphinx court examiner with a copper-brown human face, bronze eyes and short black curls, tawny lion forequarters and folded dark feathered wings, wearing a blue court mantle and resting a forepaw beside a gilded oath disc in a noble hearing chamber.",
+    "portraitKey": "sareth-goldriddle",
+    "portraitFit": "contain",
+    "image": "images/characters/sareth-goldriddle.webp",
+    "tokenImage": "images/tokens/sareth-goldriddle-token.webp",
+    "publishedAt": "2026-12-03T22:00:00-05:00"
+  },
+  {
     "id": "tamrik-slatepetal",
     "slug": "tamrik-slatepetal",
     "name": "Tamrik Slatepetal",
