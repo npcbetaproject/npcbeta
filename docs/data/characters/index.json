@@ -1,5 +1,85 @@
 [
   {
+    "id": "pellova-pegbasket",
+    "slug": "pellova-pegbasket",
+    "name": "Pellova Pegbasket",
+    "ancestry": "Halfling",
+    "role": "Caravan tent peg maker",
+    "group": "townsfolk",
+    "subtitle": "Room for tents, room for old markers",
+    "summary": "Pellova shapes wooden tent pegs beside a trade-road campsite and welcomes visitors with cheerful practical advice. A newly arrived convoy wants to pitch its largest tent across a line of old burial markers, so she offers to help find another layout.",
+    "tableNote": "Offer a spare peg, make room on your bench and describe every workable patch of ground with enthusiasm. Say, “Welcome! Hold this cord with me and we’ll find room for everyone.” She is initially friendly, helpful and talkative.",
+    "personality": "Initially friendly and eager to include newcomers; resourceful about awkward spaces, respectful of places other people remember and careful to ask before moving a marker.",
+    "motivations": "Keep the convoy sheltered, sell sound pegs and preserve the burial boundary without turning a practical camp dispute into a quarrel.",
+    "adventureHook": "Pellova asks the party to help measure a camp before the convoy drives its first pegs. The largest tent would cross three worn burial stones, while a clear strip beside the caravanserai is reserved for unloaded carts. The party can ask the cart owners about a temporary move, divide the large tent’s occupants among smaller shelters or speak with the caretaker about another usable patch. Pellova provides cord, spare pegs and her labor, and offers to mark the burial line with loose ribbon until its extent is agreed. Nobody needs to disturb a grave or prove who lies there to choose a respectful layout. A plan that keeps tents, carts and markers clear earns a welcoming road contact and help replacing lost camp fittings.",
+    "locationIds": [
+      "roadside-campsite",
+      "caravanserai",
+      "wayside-shrine"
+    ],
+    "locationFit": [
+      "Trade-road camping grounds",
+      "Caravan rest yards",
+      "Wayside memorial boundaries"
+    ],
+    "roleCategoryIds": [
+      "merchants-crafters"
+    ],
+    "locationFitCategoryIds": [
+      "roads-travel"
+    ],
+    "tags": [
+      "merchant",
+      "quest-giver"
+    ],
+    "imageAlt": "Friendly adult halfling tent peg maker with deep brown skin, dark eyes and chestnut curls held by a cream cloth band, wearing a peach linen shirt and dark teal apron and holding a wooden peg beside a basket of pegs at a caravan campsite.",
+    "portraitKey": "pellova-pegbasket",
+    "portraitFit": "contain",
+    "image": "images/characters/pellova-pegbasket.webp",
+    "tokenImage": "images/tokens/pellova-pegbasket-token.webp",
+    "publishedAt": "2026-12-04T22:00:01-05:00"
+  },
+  {
+    "id": "vesrik-sootaxle",
+    "slug": "vesrik-sootaxle",
+    "name": "Vesrik Sootaxle",
+    "ancestry": "Gnome",
+    "role": "Roadside axle greaser",
+    "group": "townsfolk",
+    "subtitle": "Grease that brings the wagons back",
+    "summary": "Vesrik services wagon axles at a trade-road stopping place and meets questions with a defensive scowl. He hides iron-eating beetles in selected grease pots to create breakdowns that send travelers to his repair partner.",
+    "tableNote": "Shield a closed grease pot with your elbow, inspect a visitor’s wheels and answer questions with a challenge. Say, “Buying a service, or teaching me my trade? Keep your fingers off the pots.” He is initially hostile, suspicious and mocking.",
+    "personality": "Initially hostile and quick to belittle objections; meticulous about ordinary servicing but willing to endanger other people’s journeys for repeat business.",
+    "motivations": "Take a share of his accomplice’s repair fees and force independent drivers to depend on their roadside workshop. He calls the sabotage a way to keep work local, while concealing the risk he creates.",
+    "adventureHook": "A carter asks the party to investigate fresh pits in iron fittings after two wagons serviced by Vesrik break down along the same trade road. GM secret: he mixes small iron-eating beetles into the pots marked with a black thread; the creatures feed only on exposed iron and retreat toward the scented resin bait he keeps in a sealed glass jar. His repair partner pays him for each stranded driver sent to the workshop. The party can compare service receipts, watch the partner collect a marked pot or ask a willing carter to let a competent wheelwright inspect the damage. Securing the marked pots and bait lets the wheelwright draw out the beetles and check each wagon before it travels again; the insects do not need to be released into the countryside. Vesrik’s fee tally records payments from the repair partner. He offers the jar and remaining stock in exchange for silence, but warning drivers, keeping the insects contained and preserving receipts can expose both participants and prevent further sabotage.",
+    "locationIds": [
+      "caravanserai",
+      "stables",
+      "bridge-tollhouse"
+    ],
+    "locationFit": [
+      "Trade-road wagon stops",
+      "Roadside servicing pitches",
+      "Caravan repair yards"
+    ],
+    "roleCategoryIds": [
+      "workers-services",
+      "underworld"
+    ],
+    "locationFitCategoryIds": [
+      "roads-travel"
+    ],
+    "tags": [
+      "antagonist"
+    ],
+    "imageAlt": "Hostile adult gnome axle greaser with olive-brown skin, amber-brown eyes, short dark hair streaked gray and a close charcoal beard, wearing an olive work coat and brown leather apron and holding a closed grease pot beside wagon fittings at a roadside servicing bench.",
+    "portraitKey": "vesrik-sootaxle",
+    "portraitFit": "contain",
+    "image": "images/characters/vesrik-sootaxle.webp",
+    "tokenImage": "images/tokens/vesrik-sootaxle-token.webp",
+    "publishedAt": "2026-12-04T22:00:00-05:00"
+  },
+  {
     "id": "orrath-slatewing",
     "slug": "orrath-slatewing",
     "name": "Orrath Slatewing",
