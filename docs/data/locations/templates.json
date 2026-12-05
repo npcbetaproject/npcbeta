@@ -1556,5 +1556,20 @@
     "flavour": "Hooves stamp against packed earth while harness buckles and tether rings clink beneath the awning. Sweat, saddle soap and damp straw scent the air as wind snaps a narrow route pennant above the yard.",
     "discovery": "One dispatch satchel bears a freshly replaced seal; beneath the wax, the original fastening has been cut and carefully stitched closed.",
     "readAloud": "A low timber relay house stands beside the road, with fresh horses tied beneath an open shelter and sealed dispatch satchels arranged on a loading bench."
+  },
+  {
+    "id": "marsh-wardens-post",
+    "name": "Marsh Warden’s Post",
+    "description": "A raised wetland shelter where wardens monitor water levels, patrol reed channels and keep rescue gear for stranded travellers.",
+    "settings": [
+      "wilderness"
+    ],
+    "condition": "maintained",
+    "image": "images/locations/marsh-wardens-post-location.webp",
+    "imageAlt": "Painterly fantasy marsh warden’s post with a low timber stilt shelter, narrow boardwalk, flat-bottomed skiff, rescue ropes, hooked poles, rain barrel and water-level marker among misty reeds.",
+    "publishedAt": "2026-12-05T08:54:14-05:00",
+    "flavour": "Water clicks softly against the pilings while reed heads hiss and bow in the wind. The damp air smells of peat, lamp oil and wet hemp drying beneath the eaves.",
+    "discovery": "A water-level post has been turned toward the marsh; its hidden face carries a second set of fresh notches that do not match the official measurements.",
+    "readAloud": "A low timber shelter rises on short pilings above the reeds, joined to a narrow boardwalk where a flat-bottomed skiff rests beside coils of rope and hooked poles."
   }
 ]
