@@ -1,5 +1,84 @@
 [
   {
+    "id": "hedra-frostpail",
+    "slug": "hedra-frostpail",
+    "name": "Hedra Frostpail",
+    "ancestry": "Dwarf",
+    "role": "Outpost ice cutter",
+    "group": "townsfolk",
+    "subtitle": "A message inside the lake ice",
+    "summary": "Hedra cuts and delivers lake ice to a wilderness outpost, greeting visitors with cheerful offers of help. A carved wooden message has appeared inside a clear block, and she wants its sender traced while the undisturbed ice still shows how it arrived.",
+    "tableNote": "Wave visitors closer, offer a dry seat and talk through what you noticed with eager curiosity. Say, “Come look! I’ve copied the words, but you should see where they sit in the ice.” She is initially friendly, warm and talkative.",
+    "personality": "Initially friendly and quick to share discoveries; observant about her work, patient with uncertainty and careful to distinguish a clue from a conclusion.",
+    "motivations": "Find the message’s sender, keep a useful outpost favor from being overlooked and finish her deliveries without losing the evidence to the thaw.",
+    "adventureHook": "Hedra asks the party to witness a message slat enclosed in an ice block before it melts and its undisturbed position can no longer be checked. The slat asks for the outpost’s spare hand-sledge at the west hunter’s cabin and bears a three-notch pine mark. Hedra has copied its wording and remembers cutting this block near the cabin’s inlet. The party can ask the stores keeper who uses that mark, compare it with trail signs or visit the cabin with an outpost guide. Its sender is an adult trapper whose returning crew cannot carry their packed blankets without the borrowed sledge; they left the slat in a shallow inlet that froze over before Hedra’s crew reached it. The party can arrange the loan, bring help or carry back a clearer request. Hedra accepts preserving notes and postponing the visit rather than sending anyone across unsafe ice, and offers ice-house shelter and introductions in thanks.",
+    "locationIds": [
+      "hunters-cabin",
+      "forest-clearing",
+      "campsite-with-fire"
+    ],
+    "locationFit": [
+      "Wilderness outpost ice houses",
+      "Remote lake supply landings",
+      "Forest trapping cabins"
+    ],
+    "roleCategoryIds": [
+      "workers-services"
+    ],
+    "locationFitCategoryIds": [
+      "wilderness"
+    ],
+    "tags": [
+      "quest-giver"
+    ],
+    "imageAlt": "Friendly adult dwarf ice cutter with warm brown skin, gray eyes and thick silver-brown braids, wearing a russet wool coat and cream scarf and holding wooden ice tongs beside a clear ice block at a forest outpost.",
+    "portraitKey": "hedra-frostpail",
+    "portraitFit": "contain",
+    "image": "images/characters/hedra-frostpail.webp",
+    "tokenImage": "images/tokens/hedra-frostpail-token.webp",
+    "publishedAt": "2026-12-05T22:00:01-05:00"
+  },
+  {
+    "id": "marrava-thorncage",
+    "slug": "marrava-thorncage",
+    "name": "Marrava Thorncage",
+    "ancestry": "Elf",
+    "role": "Outpost cage maker",
+    "group": "townsfolk",
+    "subtitle": "Quiet cages, stolen woodland voices",
+    "summary": "Marrava builds transport cages at a wilderness outpost and treats curious visitors as intruders. She conceals enchanted traps in the woods to capture speaking birds for a collector who buys their knowledge of hidden routes.",
+    "tableNote": "Keep a hand on a covered cage, inspect visitors without offering a seat and demand to know what they want. Say, “The workshop is private. Buy a cage or leave it alone.” She is initially hostile, defensive and suspicious.",
+    "personality": "Initially hostile toward questions and mocking about concern for the birds; precise in her craft and willing to turn another creature’s trust into saleable property.",
+    "motivations": "Earn enough from the collector to buy a permanent workshop and leave outpost commissions behind. She knowingly supplies captives whose route knowledge can be sold to raiders.",
+    "adventureHook": "An outpost scout asks the party to investigate after a speaking thrush who once warned crews about flooded paths disappears near Marrava’s new trail cages. GM secret: the cages silence their captives while their brass latches are closed; she keeps the captured birds beneath plain cloth covers in her workshop until the collector’s next pickup. Their plaited willow supports match offcuts beside her bench, and a packing list names the collector’s meeting place. The party can trace the supports, watch the pickup or ask a willing woodland bird to identify the missing companions. Opening each latch ends its silencing charm and lets the birds speak and leave; a watcher should first confirm a safe place for their release. The captives can describe the traps without disclosing the routes the collector wants. Marrava offers the buyer’s location in exchange for keeping her capture trade quiet, but freeing the birds, securing the list and warning outpost crews can expose the trade and its intended use by raiders.",
+    "locationIds": [
+      "hunters-cabin",
+      "forest-clearing",
+      "abandoned-logging-camp"
+    ],
+    "locationFit": [
+      "Wilderness outpost workshops",
+      "Woodland trap clearings",
+      "Remote collector camps"
+    ],
+    "roleCategoryIds": [
+      "merchants-crafters",
+      "underworld"
+    ],
+    "locationFitCategoryIds": [
+      "wilderness"
+    ],
+    "tags": [
+      "antagonist"
+    ],
+    "imageAlt": "Hostile adult elf cage maker with pale olive skin, hazel eyes, long pointed ears and straight dark auburn hair tied low, wearing a moss-green work tunic and charcoal apron beside a cloth-covered willow cage in a forest outpost workshop.",
+    "portraitKey": "marrava-thorncage",
+    "portraitFit": "contain",
+    "image": "images/characters/marrava-thorncage.webp",
+    "tokenImage": "images/tokens/marrava-thorncage-token.webp",
+    "publishedAt": "2026-12-05T22:00:00-05:00"
+  },
+  {
     "id": "pellova-pegbasket",
     "slug": "pellova-pegbasket",
     "name": "Pellova Pegbasket",
