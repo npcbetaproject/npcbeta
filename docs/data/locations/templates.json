@@ -1571,5 +1571,20 @@
     "flavour": "Water clicks softly against the pilings while reed heads hiss and bow in the wind. The damp air smells of peat, lamp oil and wet hemp drying beneath the eaves.",
     "discovery": "A water-level post has been turned toward the marsh; its hidden face carries a second set of fresh notches that do not match the official measurements.",
     "readAloud": "A low timber shelter rises on short pilings above the reeds, joined to a narrow boardwalk where a flat-bottomed skiff rests beside coils of rope and hooked poles."
+  },
+  {
+    "id": "ruined-archive",
+    "name": "Ruined Archive",
+    "description": "An ancient underground records chamber where stone tablets and sealed document cases lie among collapsed shelves and fallen masonry.",
+    "settings": [
+      "underground"
+    ],
+    "condition": "ruined",
+    "image": "images/locations/ruined-archive-location.webp",
+    "imageAlt": "Painterly fantasy ruined underground archive with broken stone shelves, carved tablets, sealed document cases, fallen masonry, a low reading plinth and daylight entering through a collapsed ceiling.",
+    "publishedAt": "2026-12-06T09:17:12-05:00",
+    "flavour": "Dust drifts through a narrow shaft of daylight while loose parchment whispers against the floor. The air smells of cold stone, dry leather and mineral damp rising from cracks in the paving.",
+    "discovery": "One stone tablet has been returned upside down; the dust beneath it preserves the outline of a smaller object that is now missing.",
+    "readAloud": "Broken stone shelves lean across a vaulted archive, their tablets and sealed cases scattered around a low reading plinth beneath a collapsed section of ceiling."
   }
 ]
