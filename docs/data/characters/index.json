@@ -1,5 +1,84 @@
 [
   {
+    "id": "drevik-siltprobe",
+    "slug": "drevik-siltprobe",
+    "name": "Drevik Siltprobe",
+    "ancestry": "Goblin",
+    "role": "Ruin drain inspector",
+    "group": "townsfolk",
+    "subtitle": "A dry cistern, a rising danger",
+    "summary": "Drevik checks the drains beneath an ancient dungeon excavation and snaps at anyone who interrupts his measurements. A cistern has suddenly emptied, and he suspects its water is collecting behind a wall beside an occupied work chamber.",
+    "tableNote": "Keep counting damp marks on a measuring rod and answer interruptions with a suspicious glare. Say, “Stand back. Unless you know where that water went, you are in my way.” He is initially hostile, defensive and impatient.",
+    "personality": "Initially hostile toward visitors and dismissive of guesses; meticulous about water levels, protective of workers and willing to revise a conclusion when shown evidence.",
+    "motivations": "Locate the diverted water, keep the excavation crew out of a flooded chamber and prove that drain inspection deserves a place in every expedition budget.",
+    "adventureHook": "Drevik asks the party to warn the excavation crew and help trace a newly dry cistern before work resumes. A wet streak leads from its outlet to a cracked stone partition beside the crew’s lower chamber; a recently shifted paving slab has blocked the normal drain. The party can compare his older level marks, listen for water through the partition or ask the crew who moved the slab. Moving everyone uphill first makes time for an inspection. Drevik can then direct the reopening of the original outlet from the upper passage, letting the trapped water return to an unoccupied settling pit. Breaking the partition instead would release it into the work chamber. He accepts suspending excavation if the outlet cannot be reached safely. Evidence that the slab was moved to retrieve a dropped tool explains the accident without requiring a saboteur. He offers his drainage sketch and a dry route through the ruins in return, though his thanks remain gruff.",
+    "locationIds": [
+      "cistern-chamber",
+      "forgotten-storeroom",
+      "ruined-archive"
+    ],
+    "locationFit": [
+      "Ancient dungeon cisterns",
+      "Excavated service passages",
+      "Ruined archive foundations"
+    ],
+    "roleCategoryIds": [
+      "workers-services"
+    ],
+    "locationFitCategoryIds": [
+      "dungeons-ruins"
+    ],
+    "tags": [
+      "quest-giver"
+    ],
+    "imageAlt": "Hostile adult goblin drain inspector with moss-green skin, amber eyes, broad pointed ears and short charcoal hair, wearing an ochre work jacket and dark leather belt and holding a marked wooden measuring rod in an ancient stone cistern.",
+    "portraitKey": "drevik-siltprobe",
+    "portraitFit": "contain",
+    "image": "images/characters/drevik-siltprobe.webp",
+    "tokenImage": "images/tokens/drevik-siltprobe-token.webp",
+    "publishedAt": "2026-12-06T22:00:01-05:00"
+  },
+  {
+    "id": "othena-palevisor",
+    "slug": "othena-palevisor",
+    "name": "Othena Palevisor",
+    "ancestry": "Human",
+    "role": "Funerary mask restorer",
+    "group": "townsfolk",
+    "subtitle": "New faces for obedient guardians",
+    "summary": "Othena restores funerary masks in the side chambers of an ancient tomb, treating visitors as routine customers. Her replacement masks secretly redirect the tomb’s stone sentinels, which she uses to seize expeditions’ valuables under the guise of burial law.",
+    "tableNote": "Continue brushing pale clay from a mask, quote a price and ask visitors to keep clear of the drying shelf. Say, “Restoration is paid in advance. Questions are extra.” She is initially indifferent, busy and strictly transactional.",
+    "personality": "Initially indifferent and professionally detached; patient with delicate craft, calculating about risk and ready to describe deliberate theft as a necessary restoration fee.",
+    "motivations": "Raise enough stolen wealth to establish her own restoration school. She resents patrons who underpay craftworkers, but knowingly targets unrelated expeditions to finance her ambitions.",
+    "adventureHook": "An expedition porter asks the party to recover a chest confiscated by a tomb sentinel wearing a freshly repaired mask. GM secret: Othena has fitted the guardians with clay replacements that obey the small bronze maker’s stamp she carries. She orders them to block exits and collect valuables as supposed burial dues, then stores the loot behind her drying shelves. The party can compare fresh mask clay with her supplies, question earlier victims or watch her use the stamp during a test. The original guardian masks remain wrapped beneath her bench; fitting one back onto a stationary sentinel restores its old command to guard the inner burial door rather than rob visitors. Taking the stamp away stops new orders, and the guardians stand still until given another command. Othena will trade the stolen chest for silence, but recovering the originals and securing the stamp can free the passage for every expedition. Her workshop ledger records each seizure and its intended sale. The party can negotiate restitution, expose the scheme or confront her before the next crew enters.",
+    "locationIds": [
+      "burial-vault",
+      "crypt",
+      "ritual-chamber"
+    ],
+    "locationFit": [
+      "Ancient dungeon burial halls",
+      "Ruined funerary workshops",
+      "Tomb guardian galleries"
+    ],
+    "roleCategoryIds": [
+      "merchants-crafters",
+      "underworld"
+    ],
+    "locationFitCategoryIds": [
+      "dungeons-ruins"
+    ],
+    "tags": [
+      "antagonist"
+    ],
+    "imageAlt": "Indifferent adult human funerary mask restorer with tawny skin, brown eyes and black hair in a compact braided bun, wearing a muted plum work dress and pale clay-dusted apron and holding an ivory-colored clay mask in an ancient tomb workshop.",
+    "portraitKey": "othena-palevisor",
+    "portraitFit": "contain",
+    "image": "images/characters/othena-palevisor.webp",
+    "tokenImage": "images/tokens/othena-palevisor-token.webp",
+    "publishedAt": "2026-12-06T22:00:00-05:00"
+  },
+  {
     "id": "hedra-frostpail",
     "slug": "hedra-frostpail",
     "name": "Hedra Frostpail",
