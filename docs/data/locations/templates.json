@@ -1586,5 +1586,22 @@
     "flavour": "Dust drifts through a narrow shaft of daylight while loose parchment whispers against the floor. The air smells of cold stone, dry leather and mineral damp rising from cracks in the paving.",
     "discovery": "One stone tablet has been returned upside down; the dust beneath it preserves the outline of a smaller object that is now missing.",
     "readAloud": "Broken stone shelves lean across a vaulted archive, their tablets and sealed cases scattered around a low reading plinth beneath a collapsed section of ceiling."
+  },
+  {
+    "id": "floodgate-house",
+    "name": "Floodgate House",
+    "description": "A timber-and-stone control station where paired sluice gates regulate water through a narrow channel.",
+    "settings": [
+      "village",
+      "town",
+      "wilderness"
+    ],
+    "condition": "maintained",
+    "image": "images/locations/floodgate-house-location.webp",
+    "imageAlt": "Painterly fantasy riverside floodgate house with timber sluice gates, iron winding wheels, mossy stonework and a narrow footbridge under an overcast sky.",
+    "publishedAt": "2026-12-07T09:08:41-05:00",
+    "flavour": "Water drums against the lower planks while the gears answer with slow wooden creaks. The wet air carries the smell of river weed, lamp oil and freshly greased iron.",
+    "discovery": "One winding drum bears fresh scrape marks, and its gate has been lowered a handspan below the level recorded by the notches on the frame.",
+    "readAloud": "Two iron winding wheels stand beneath the open side of a mossy floodgate house, above timber gates that hold back a fast, narrow channel."
   }
 ]
