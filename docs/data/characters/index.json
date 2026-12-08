@@ -1,5 +1,85 @@
 [
   {
+    "id": "beldra-embergrout",
+    "slug": "beldra-embergrout",
+    "name": "Beldra Embergrout",
+    "ancestry": "Dwarf",
+    "role": "Taproom hearth tile setter",
+    "group": "townsfolk",
+    "subtitle": "A guest token behind the hearth",
+    "summary": "Beldra repairs taproom hearths and welcomes anyone willing to hear how the tiles fit together. A brass guest token has slipped from an old mortar joint, and she wants to find the former worker it was issued to before the hearth is sealed again.",
+    "tableNote": "Make room beside the cold hearth, offer a spare stool and explain your discovery with delighted detail. Say, “Come look at this! Someone kept a promise in brass, and I would like to know to whom.” She is initially friendly, warm and talkative.",
+    "personality": "Initially friendly and eager to include visitors; proud of careful work, curious about ordinary lives and patient when a keepsake matters more than its metal.",
+    "motivations": "Return the token to its owner, finish a sound hearth and help the taproom remember the people whose labor kept it open.",
+    "adventureHook": "Beldra asks the party to trace a brass token stamped with a salmon and the words “a room when needed.” The innkeeper’s older guest book records the same mark beside a retired kitchen worker’s name, and a regular remembers that worker moving to rooms above the nearby general store. The party can ask the regular for an introduction, compare the entry with the token or invite the former worker to visit. The worker confirms that the old proprietor promised occasional lodging after years of night shifts and would value a room while their own stairs are repaired. The present innkeeper inherited the building without hearing that story. Beldra offers to preserve the token in a loose display setting while everyone discusses honoring the promise, arranging another room or simply returning the keepsake. She accepts any decision the worker freely chooses and offers a repaired hearth tile as thanks for helping make the introduction.",
+    "locationIds": [
+      "tavern",
+      "inn",
+      "general-store"
+    ],
+    "locationFit": [
+      "Taproom hearths",
+      "Old coaching inns",
+      "Tavern repair benches"
+    ],
+    "roleCategoryIds": [
+      "merchants-crafters"
+    ],
+    "locationFitCategoryIds": [
+      "settlements"
+    ],
+    "tags": [
+      "quest-giver"
+    ],
+    "imageAlt": "Friendly adult dwarf hearth tile setter with deep brown skin, hazel eyes and silver hair in a thick low braid, wearing a blue work shirt and terracotta apron and holding a glazed hearth tile and small brass token beside a cold tavern fireplace.",
+    "portraitKey": "beldra-embergrout",
+    "portraitFit": "contain",
+    "image": "images/characters/beldra-embergrout.webp",
+    "tokenImage": "images/tokens/beldra-embergrout-token.webp",
+    "publishedAt": "2026-12-07T22:00:01-05:00"
+  },
+  {
+    "id": "corven-umberglass",
+    "slug": "corven-umberglass",
+    "name": "Corven Umberglass",
+    "ancestry": "Human",
+    "role": "Taproom portraitist",
+    "group": "townsfolk",
+    "subtitle": "False witnesses in fresh paint",
+    "summary": "Corven sells quick portraits from a taproom alcove and treats interruptions as lost working time. He secretly turns selected paintings into obedient doubles, sending them to discredit witnesses against the civic patron who promises to restore his family’s confiscated home.",
+    "tableNote": "Keep mixing paint, quote the sitting fee without looking up and point clients toward the stool. Say, “Sit still. Conversation costs another sitting.” He is initially indifferent, busy and strictly transactional.",
+    "personality": "Initially indifferent and professionally detached; exacting about likenesses, bitter about dispossession and willing to endanger strangers while calling his own bargain fair.",
+    "motivations": "Recover his family’s house and turn his taproom trade into a prestigious studio. He blames an unjust confiscation for his losses, yet knowingly helps a patron suppress other people’s lawful claims.",
+    "adventureHook": "A carter asks the party for help after someone with their face withdraws a truthful complaint at a civic hearing while they are working at the inn. GM secret: Corven copies customers chosen by his patron’s clerk, then animates their portraits with a varnish charm. The doubles carry rehearsed testimony; the real people remain free and unaware. A paid runner escorts them from the taproom’s rear room, and the clerk arranges hearing access. Corven keeps the active canvases behind a false drying rack alongside the patron’s written promise of his family house. His weakness is the painter’s need for an intact likeness: wiping the uncured varnish from an active canvas with his ordinary cleaning oil dismisses its double without harming the original person. The party can compare sitting receipts with hearing dates, watch the runner or arrange for a real witness and their double to appear together. Securing the canvases and clerk’s instructions prevents further substitutions. Corven offers to betray his patron if the party protects his claim to the house, but restitution to the falsely accused and preservation of the witnesses’ accounts need not depend on that bargain.",
+    "locationIds": [
+      "tavern",
+      "inn",
+      "scriveners-office"
+    ],
+    "locationFit": [
+      "Taproom portrait alcoves",
+      "Inn back rooms",
+      "Civic hearing waiting rooms"
+    ],
+    "roleCategoryIds": [
+      "merchants-crafters",
+      "scholars-magic",
+      "underworld"
+    ],
+    "locationFitCategoryIds": [
+      "settlements"
+    ],
+    "tags": [
+      "antagonist"
+    ],
+    "imageAlt": "Indifferent adult human taproom portraitist with light olive skin, gray eyes, wavy dark hair and a narrow trimmed beard, wearing a burgundy doublet and charcoal paint-stained apron and holding a palette and brush in a tavern alcove.",
+    "portraitKey": "corven-umberglass",
+    "portraitFit": "contain",
+    "image": "images/characters/corven-umberglass.webp",
+    "tokenImage": "images/tokens/corven-umberglass-token.webp",
+    "publishedAt": "2026-12-07T22:00:00-05:00"
+  },
+  {
     "id": "drevik-siltprobe",
     "slug": "drevik-siltprobe",
     "name": "Drevik Siltprobe",
