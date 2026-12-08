@@ -1603,5 +1603,21 @@
     "flavour": "Water drums against the lower planks while the gears answer with slow wooden creaks. The wet air carries the smell of river weed, lamp oil and freshly greased iron.",
     "discovery": "One winding drum bears fresh scrape marks, and its gate has been lowered a handspan below the level recorded by the notches on the frame.",
     "readAloud": "Two iron winding wheels stand beneath the open side of a mossy floodgate house, above timber gates that hold back a fast, narrow channel."
+  },
+  {
+    "id": "weigh-house",
+    "name": "Weigh House",
+    "description": "A civic measuring station where merchants certify carts, bulk goods and cargo against official weights before trade or taxation.",
+    "settings": [
+      "town",
+      "city"
+    ],
+    "condition": "maintained",
+    "image": "images/locations/weigh-house-location.webp",
+    "imageAlt": "Painterly fantasy civic weigh house with a suspended cargo platform, iron balance beam, nested official weights, clerk’s counter, grain sacks, sealed crates and a wooden handcart.",
+    "publishedAt": "2026-12-08T08:49:31-05:00",
+    "flavour": "Chains knock softly against the frame whenever a loaded cart rolls across the cobbles. The air smells of grain dust, wax seals and iron rubbed with oil.",
+    "discovery": "One official iron weight has a neat plug of darker metal set into its base, making it heavier than the matching measure beside it.",
+    "readAloud": "An iron balance beam hangs above a broad wooden weighing platform, facing shelves of nested weights, a clerk’s counter and stacks of sealed cargo."
   }
 ]
