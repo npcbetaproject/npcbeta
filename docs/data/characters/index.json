@@ -1,5 +1,85 @@
 [
   {
+    "id": "rulda-wickegg",
+    "slug": "rulda-wickegg",
+    "name": "Rulda Wickegg",
+    "ancestry": "Orc",
+    "role": "Market egg candler",
+    "group": "townsfolk",
+    "subtitle": "A song inside the egg crate",
+    "summary": "Rulda checks eggs by lamplight at an open-air market and snaps at customers who crowd her bench. A crate has begun singing whenever the market bell rings, and she wants facts before an honest seller is accused of passing off enchanted stock.",
+    "tableNote": "Shield the inspection lamp with one hand, glare at the crowd and demand a clear work space. Say, “Step back. A noise is not proof, and your shouting is not helping.” She is initially hostile, defensive and impatient.",
+    "personality": "Initially hostile toward interruptions and quick to challenge careless claims; meticulous in her trade, protective of fair dealing and willing to admit when a test changes her mind.",
+    "motivations": "Find what is making the crate sing, keep sound eggs from being needlessly discarded and restore a usable work bench before the next delivery.",
+    "adventureHook": "Rulda asks the party to make room for a calm inspection after a buyer claims that a seller’s singing eggs must be counterfeit. Her lamp shows ordinary eggs, but the crate hums the same three notes after each market bell. The party can move the eggs into another basket with the seller’s permission, compare the tune with a nearby musician’s song or examine the maker’s mark beneath the crate. The empty box still sings: it was borrowed from a festival prop store, where its slats received a harmless answering-song charm. The store’s keeper can identify the mark and explain how to silence it by closing the small wooden sound shutter under the handle. Rulda offers to repeat her inspection in front of the buyer and help arrange a replacement crate. An agreed refund, a witnessed demonstration or returning the borrowed box can settle the dispute without treating the seller’s innocence as something they must purchase.",
+    "locationIds": [
+      "market-square",
+      "general-store",
+      "weigh-house"
+    ],
+    "locationFit": [
+      "Open-air egg stalls",
+      "Market inspection benches",
+      "Produce delivery courts"
+    ],
+    "roleCategoryIds": [
+      "merchants-crafters"
+    ],
+    "locationFitCategoryIds": [
+      "settlements"
+    ],
+    "tags": [
+      "merchant",
+      "quest-giver"
+    ],
+    "imageAlt": "Hostile adult orc egg candler with olive-green skin, amber eyes, short black curls and small lower tusks, wearing a mustard work tunic and teal apron and holding an egg beside a hooded inspection lamp at an outdoor market stall.",
+    "portraitKey": "rulda-wickegg",
+    "portraitFit": "contain",
+    "image": "images/characters/rulda-wickegg.webp",
+    "tokenImage": "images/tokens/rulda-wickegg-token.webp",
+    "publishedAt": "2026-12-08T22:00:01-05:00"
+  },
+  {
+    "id": "varrok-barleyseal",
+    "slug": "varrok-barleyseal",
+    "name": "Varrok Barleyseal",
+    "ancestry": "Orc",
+    "role": "Market grain factor",
+    "group": "townsfolk",
+    "subtitle": "Full stores, empty relief carts",
+    "summary": "Varrok arranges grain sales beneath a market awning and treats questions about his stores as an insult. He conceals publicly funded relief grain while pressuring hungry growers to sell him the fields he wants for a private reserve estate.",
+    "tableNote": "Keep a palm on the store keys, interrupt questions with a demand for credentials and dismiss objections with a sneer. Say, “My stores are accounted for. Bring an order or get out of my stall.” He is initially hostile, arrogant and suspicious.",
+    "personality": "Initially hostile to scrutiny and contemptuous of small sellers; disciplined about storage, frightened of scarcity and willing to create other people’s hardship to secure his own future.",
+    "motivations": "Acquire a continuous stretch of farmland and control a reserve that nobody can take from him. A past season of scarcity explains his fear, but he knowingly withholds relief from unrelated growers to force cheap sales.",
+    "adventureHook": "A grower asks the party to investigate after Varrok offers to buy their field on the same morning another relief delivery is canceled. GM secret: he has reported the relief sacks as damp and unfit, moved the sound grain behind his market store’s inner partition and ordered his paid foreman to load private buyers after dark. A clerk supplies false rejection slips, hired carts move the sacks, and a moneylender finances the land offers. His practical weakness is the relief grain’s blue municipal seal: breaking it makes the grain unacceptable to his private buyers, so the concealed sacks still carry marks matching the public weigh-house manifest. The party can compare rejection dates with cart movements, ask a willing porter to describe the inner store or bring the relief steward to witness the intact seals. A second inspection can establish that the grain is sound before it is distributed. Securing the sealed sacks, false slips and land offers can expose the coordinated scheme and stop the next sale. Varrok offers one delivery in exchange for silence, but the growers can demand the full relief stock and withdraw their coerced offers. His backers may abandon him when shown that their security depends on stolen public grain.",
+    "locationIds": [
+      "market-square",
+      "granary",
+      "weigh-house"
+    ],
+    "locationFit": [
+      "Open-air grain exchanges",
+      "Market store yards",
+      "Public relief weighing courts"
+    ],
+    "roleCategoryIds": [
+      "merchants-crafters",
+      "underworld"
+    ],
+    "locationFitCategoryIds": [
+      "settlements"
+    ],
+    "tags": [
+      "antagonist"
+    ],
+    "imageAlt": "Hostile adult orc grain factor with gray-green skin, pale brown eyes, swept-back salt-and-pepper hair, a close beard and prominent lower tusks, wearing a dark green merchant coat and rust sash and holding store keys beside sealed grain sacks under a market awning.",
+    "portraitKey": "varrok-barleyseal",
+    "portraitFit": "contain",
+    "image": "images/characters/varrok-barleyseal.webp",
+    "tokenImage": "images/tokens/varrok-barleyseal-token.webp",
+    "publishedAt": "2026-12-08T22:00:00-05:00"
+  },
+  {
     "id": "beldra-embergrout",
     "slug": "beldra-embergrout",
     "name": "Beldra Embergrout",
