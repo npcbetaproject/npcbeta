@@ -1619,5 +1619,21 @@
     "flavour": "Chains knock softly against the frame whenever a loaded cart rolls across the cobbles. The air smells of grain dust, wax seals and iron rubbed with oil.",
     "discovery": "One official iron weight has a neat plug of darker metal set into its base, making it heavier than the matching measure beside it.",
     "readAloud": "An iron balance beam hangs above a broad wooden weighing platform, facing shelves of nested weights, a clerk’s counter and stacks of sealed cargo."
+  },
+  {
+    "id": "boundary-stones",
+    "name": "Boundary Stones",
+    "description": "A marked border where dressed stones define the legal edge between neighbouring holdings, roads or jurisdictions.",
+    "settings": [
+      "village",
+      "wilderness"
+    ],
+    "condition": "maintained",
+    "image": "images/locations/boundary-stones-location.webp",
+    "imageAlt": "Painterly fantasy rural boundary marked by a line of weathered standing stones beside a shallow ditch and hedgerow, with one tilted marker and simple fields under an overcast sky.",
+    "publishedAt": "2026-12-09T08:38:35-05:00",
+    "flavour": "Wind combs through the hedge while wet grass rasps against the stone faces. The air smells of damp earth, crushed thyme and rain caught in the ditch.",
+    "discovery": "One marker sits in freshly packed soil a few paces from the older socket where its lichen-stained base once stood.",
+    "readAloud": "A line of waist-high boundary stones follows a shallow ditch between two fields, with one marker leaning apart from the rest."
   }
 ]
