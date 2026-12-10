@@ -1635,5 +1635,21 @@
     "flavour": "Wind combs through the hedge while wet grass rasps against the stone faces. The air smells of damp earth, crushed thyme and rain caught in the ditch.",
     "discovery": "One marker sits in freshly packed soil a few paces from the older socket where its lichen-stained base once stood.",
     "readAloud": "A line of waist-high boundary stones follows a shallow ditch between two fields, with one marker leaning apart from the rest."
+  },
+  {
+    "id": "tithe-barn",
+    "name": "Tithe Barn",
+    "description": "A communal storehouse where rents and tithes paid in grain, fruit and other produce are measured, recorded and kept for later distribution.",
+    "settings": [
+      "village",
+      "town"
+    ],
+    "condition": "maintained",
+    "image": "images/locations/tithe-barn-location.webp",
+    "imageAlt": "Painterly fantasy tithe barn of weathered timber and pale stone with open doors, stacked grain sacks, storage bins, measuring tubs, a handcart, produce baskets and a small tally bench beside muddy cart ruts.",
+    "publishedAt": "2026-12-10T08:56:57-05:00",
+    "flavour": "Mud shines between the cart ruts, and loose straw whispers across the threshold. The barn smells of dry grain, apples, damp wool sacks and old timber.",
+    "discovery": "A thin trail of kernels spills from beneath a loose exterior plank, where a narrow channel has been cut into the back of a sealed grain bin.",
+    "readAloud": "Broad timber doors stand open on a stone-and-oak barn, revealing stacked grain sacks, measuring tubs, storage bins and a small tally bench."
   }
 ]
