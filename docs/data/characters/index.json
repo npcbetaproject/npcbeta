@@ -1,5 +1,85 @@
 [
   {
+    "id": "trizzen-copperrill",
+    "slug": "trizzen-copperrill",
+    "name": "Trizzen Copperrill",
+    "ancestry": "Kobold",
+    "role": "Royal fountain keeper",
+    "group": "townsfolk",
+    "subtitle": "No audience beside the broken sluice",
+    "summary": "Trizzen maintains the fountains in a royal garden and answers interruptions with a sharp, suspicious hiss. He has barred a garden audience after a sluice counterweight breaks, leaving the fountain draining the reserve that gardeners need for newly planted trees.",
+    "tableNote": "Plant the valve key across the passage, flick your tail at anyone approaching and point to the falling reservoir mark. Say, “The trees drink from this too. Stop ordering the water about and help me count it.” He is initially hostile, defensive and impatient.",
+    "personality": "Initially hostile toward status and hurried demands; attentive to small mechanical changes, proud of useful work and unwilling to confuse ceremony with a safe place to stand.",
+    "motivations": "Balance the garden’s water use, secure the broken sluice and keep the court from treating the gardeners’ supply as expendable decoration.",
+    "adventureHook": "A court usher asks the party to get a garden audience admitted after Trizzen closes the gate. The fountain’s sluice counterweight has broken, and its open gate is emptying the shared reservoir into the ornamental basin. Gardeners want the remaining reserve for newly planted trees; the ushers want the fountain running for the audience. Trizzen can hold the sluice shut with a balanced pair of water buckets until its proper weight is repaired, but the available buckets are serving both groups. The party can arrange a measured loan of the ushers’ decorative water buckets, help the gardeners distribute their allotted water first or persuade both groups to share containers and record what must be returned. With a temporary balance and a clear refill agreement, Trizzen can stop the waste and admit the audience beside a quiet fountain. He accepts a modest display using recirculated basin water if it leaves the reserve untouched. If someone forces the gate or pulls away his temporary balance, he strikes with the valve key and bites at grasping hands; he stops when the interference ends. A witnessed water tally and agreed repair shift earn his help navigating the estate’s service channels.",
+    "locationIds": [
+      "courtyard",
+      "cistern-chamber",
+      "servants-passage"
+    ],
+    "locationFit": [
+      "Royal garden fountain terraces",
+      "Noble estate waterworks",
+      "Palace service walks"
+    ],
+    "roleCategoryIds": [
+      "workers-services"
+    ],
+    "locationFitCategoryIds": [
+      "castles-estates"
+    ],
+    "tags": [
+      "quest-giver"
+    ],
+    "imageAlt": "Hostile adult kobold royal fountain keeper with rust-red scales, amber eyes, a narrow reptilian muzzle and two short swept horns, wearing a faded blue work coat and leather tool belt and holding a brass valve key beside a palace garden fountain.",
+    "portraitKey": "trizzen-copperrill",
+    "portraitFit": "contain",
+    "image": "images/characters/trizzen-copperrill.webp",
+    "tokenImage": "images/tokens/trizzen-copperrill-token.webp",
+    "publishedAt": "2026-12-10T22:00:01-05:00"
+  },
+  {
+    "id": "zelphara-ambercoil",
+    "slug": "zelphara-ambercoil",
+    "name": "Zelphara Ambercoil",
+    "ancestry": "Lamia",
+    "role": "Court jewel assessor",
+    "group": "townsfolk",
+    "subtitle": "Borrowed wards for a private war",
+    "summary": "Zelphara welcomes court households to her jewel assessment pavilion with warm, attentive conversation. She secretly drains protective heirlooms into ward-gems that she supplies to hired fighters preparing an assault on a neighboring estate.",
+    "tableNote": "Remember a visitor’s name, praise the workmanship of their keepsake and offer a comfortable seat within your coils. Say, “A lovely piece, my friend. Tell me who first trusted you with it.” She is initially friendly, helpful and warmly talkative.",
+    "personality": "Initially friendly and attentive, with a craftworker’s interest in other people’s treasures; privately calculating, fiercely loyal to her displaced kin and willing to expose unrelated households to danger for her own campaign.",
+    "motivations": "Retake an estate that expelled her kin by equipping a hired company with stolen wards. Her grievance is real, but she knowingly strips innocent owners’ protection and plans an assault that will endanger the current household.",
+    "adventureHook": "A household attendant asks the party to investigate after a recently assessed brooch no longer turns aside the harmless sparks used to test its ward. GM secret: Zelphara’s copper assay loop draws a keepsake’s protection into a labeled garnet while the loop is closed. A steward arranges appointments, two paid escorts guard her pavilion, and a hired company accepts the charged garnets as its advance payment. Her weakness is the transfer’s need for an unbroken assay circuit: opening the loop stops a current drain, and touching a stored garnet to its original keepsake returns that ward and empties the gem. The labels and appointment book identify each owner; a dispatch names the company’s departure before the planned estate attack. The party can ask willing owners to compare tests, secure the loop or intercept the dispatch and gems. Zelphara offers to restore a favorite client’s ward for silence, but recovering every garnet can protect the owners and deprive the assault of its payment. She may negotiate an honest hearing of her kin’s claim after restitution. If the party seizes the gems or threatens her escorts, she lashes with her serpent tail and coils around armed opponents to hold them back; an offered withdrawal and witnessed return of the wards can reopen negotiation.",
+    "locationIds": [
+      "courtyard",
+      "great-hall",
+      "private-residence"
+    ],
+    "locationFit": [
+      "Royal jewel assessment pavilions",
+      "Noble estate reception halls",
+      "Court household treasure rooms"
+    ],
+    "roleCategoryIds": [
+      "merchants-crafters",
+      "scholars-magic",
+      "underworld"
+    ],
+    "locationFitCategoryIds": [
+      "castles-estates"
+    ],
+    "tags": [
+      "antagonist"
+    ],
+    "imageAlt": "Friendly adult lamia court jewel assessor with deep brown skin, gold eyes, long black braids and a turquoise-scaled serpent lower body, wearing a plum court robe and gold sash and holding a copper assay loop beside garnets in a noble estate pavilion.",
+    "portraitKey": "zelphara-ambercoil",
+    "portraitFit": "contain",
+    "image": "images/characters/zelphara-ambercoil.webp",
+    "tokenImage": "images/tokens/zelphara-ambercoil-token.webp",
+    "publishedAt": "2026-12-10T22:00:00-05:00"
+  },
+  {
     "id": "ansel-bramblefold",
     "slug": "ansel-bramblefold",
     "name": "Ansel Bramblefold",
