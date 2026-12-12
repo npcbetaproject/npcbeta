@@ -1,5 +1,85 @@
 [
   {
+    "id": "erdrin-rimeweft",
+    "slug": "erdrin-rimeweft",
+    "name": "Erdrin Rimeweft",
+    "ancestry": "Dwarf",
+    "role": "Roadside snowshoe maker",
+    "group": "townsfolk",
+    "subtitle": "A familiar patch in the wrong tracks",
+    "summary": "Erdrin repairs snowshoes at a mountain trade-road stopping place and treats hurried customers with blunt suspicion. He recognizes his own crooked willow splice in tracks from a caravan that never reached its next shelter.",
+    "tableNote": "Turn a snowshoe over, test its binding twice and make visitors wait until you finish. Say, “You can complain about my pace after we find the people who made these tracks.” He is initially hostile, defensive and curt.",
+    "personality": "Initially hostile toward strangers and careless promises; meticulous about his craft, impatient with boasting and quietly generous to people who do the work they offer.",
+    "motivations": "Find the missing travelers before another snowfall hides their route, and make equipment that gets its wearer home rather than merely looking sound on a stall.",
+    "adventureHook": "A caravan overdue at the next shelter bought repairs from Erdrin that morning. Beside the mountain trade road he finds the print of his distinctive willow splice turning toward an old quarry hollow instead of the marked shelter. He asks the party to follow while the tracks remain visible and lends spare snowshoes once everyone learns to fasten them. The travelers took cover after a pack animal slipped; one adult has an injured ankle, and the others refuse to leave the animal or their wool bales. Erdrin can identify the party’s return route from the repaired print and organize warm food at the roadside camp. The party can bring a sled and extra hands from the caravanserai, persuade the travelers to cache their bales under a marked cover or lead the uninjured back while arranging help for the remaining pair. Moving everyone before the next snowfall matters more than recovering every bale. Erdrin rewards a safe return with repairs and an introduction to mountain carters.",
+    "locationIds": [
+      "mountain-trail",
+      "roadside-campsite",
+      "caravanserai"
+    ],
+    "locationFit": [
+      "Snowbound mountain trade roads",
+      "Roadside equipment stalls",
+      "Caravan shelter approaches"
+    ],
+    "roleCategoryIds": [
+      "merchants-crafters"
+    ],
+    "locationFitCategoryIds": [
+      "roads-travel"
+    ],
+    "tags": [
+      "quest-giver",
+      "merchant"
+    ],
+    "imageAlt": "Suspicious adult male dwarf roadside snowshoe maker with weathered brown skin, dark eyes, a broad nose and a short braided iron-gray beard, wearing a complete rust-red wool cap, ochre wool coat and leather apron and holding a willow-framed snowshoe at a snowy mountain trade-road stall.",
+    "portraitKey": "erdrin-rimeweft",
+    "portraitFit": "contain",
+    "image": "images/characters/erdrin-rimeweft.webp",
+    "tokenImage": "images/tokens/erdrin-rimeweft-token.webp",
+    "publishedAt": "2026-12-11T22:00:01-05:00"
+  },
+  {
+    "id": "vezzi-bucklefen",
+    "slug": "vezzi-bucklefen",
+    "name": "Vezzi Bucklefen",
+    "ancestry": "Goblin",
+    "role": "Roadside harness inspector",
+    "group": "townsfolk",
+    "subtitle": "The wagon she means to leave behind",
+    "summary": "Vezzi inspects caravan harnesses at a trade-road staging yard with a bored, strictly professional manner. She quietly replaces one guarded wagon’s sound traces with weak leather so accomplices can abduct the adult witness traveling inside.",
+    "tableNote": "Keep your eyes on a leather gauge, answer without looking up and quote a fee before offering an opinion. Say, “Set the harness here. You talk; I measure.” She is initially indifferent, busy and transactional.",
+    "personality": "Initially indifferent to travelers’ stories and status; orderly, patient and careful with tools, but willing to put a stranger in danger to conceal her own crimes.",
+    "motivations": "Prevent a former accomplice from testifying about the freight thefts she arranged. She plans to deliver the witness to her former gang in exchange for destroying the records that implicate her.",
+    "adventureHook": "A guard asks the party to investigate when Vezzi insists on inspecting the same wagon twice before a trade-road departure. GM secret: she has exchanged its sound traces for weak leather that should part on the first steep rise. The wagon carries an adult witness who can identify her role in earlier freight thefts; two accomplices wait beyond the rise to seize the witness while the escort steadies the wagon. Vezzi keeps the original traces rolled beneath her bench, and a short route sketch marks the waiting place. A competent harness maker can compare the replacements with the originals; preserving both sets and warning the escort lets the party replace the weak traces and change the witness’s transport. They can also watch the waiting place, confront Vezzi before departure or arrange a guarded meeting that exposes the abductors. Vezzi offers the accomplices’ names if the party lets her flee, but the witness can identify her independently. Securing the witness and notifying the escort stops the planned abduction without deliberately breaking a harness or putting passengers on the dangerous rise.",
+    "locationIds": [
+      "caravanserai",
+      "stables",
+      "roadside-campsite"
+    ],
+    "locationFit": [
+      "Trade-road caravan staging yards",
+      "Roadside harness inspection benches",
+      "Steep caravan-road approaches"
+    ],
+    "roleCategoryIds": [
+      "workers-services",
+      "underworld"
+    ],
+    "locationFitCategoryIds": [
+      "roads-travel"
+    ],
+    "tags": [
+      "antagonist"
+    ],
+    "imageAlt": "Indifferent adult female goblin roadside harness inspector with olive-green skin, pale amber eyes, a long narrow nose, large pointed ears and dark hair tied in a low knot, wearing a plum work jacket and a worn leather apron and measuring a harness strap with a brass gauge in a trade-road staging yard.",
+    "portraitKey": "vezzi-bucklefen",
+    "portraitFit": "contain",
+    "image": "images/characters/vezzi-bucklefen.webp",
+    "tokenImage": "images/tokens/vezzi-bucklefen-token.webp",
+    "publishedAt": "2026-12-11T22:00:00-05:00"
+  },
+  {
     "id": "trizzen-copperrill",
     "slug": "trizzen-copperrill",
     "name": "Trizzen Copperrill",
