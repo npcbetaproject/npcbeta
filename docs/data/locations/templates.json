@@ -1684,5 +1684,22 @@
     "flavour": "Pale smoke rolls across the yard while the firebox answers with a low, steady roar. The damp air smells of wet stone, woodsmoke and sharp mineral dust that catches in the throat.",
     "discovery": "Beneath the covered lime barrel, a waxed delivery tally records twice as many finished loads as the yard currently holds.",
     "readAloud": "A squat stone kiln rises from a grassy bank, its arched firebox glowing beneath piles of pale limestone, long iron tools and a rain-dark wood shelter."
+  },
+  {
+    "id": "smokehouse",
+    "name": "Smokehouse",
+    "description": "A low outbuilding where fish, meat and sausages are cured over a slow wood fire for storage and trade.",
+    "settings": [
+      "village",
+      "town",
+      "wilderness"
+    ],
+    "condition": "maintained",
+    "image": "images/locations/smokehouse-location.webp",
+    "imageAlt": "Painterly fantasy smokehouse of rain-dark fieldstone and timber with an open plank door, blue-grey roof smoke, glowing fire pan, hanging fish, hams and sausages, stacked wood, salt crocks, juniper bundles, baskets and a handcart.",
+    "publishedAt": "2026-12-13T09:14:08-05:00",
+    "flavour": "Blue smoke gathers beneath the rafters while fat hisses softly onto the coals. Salt, juniper and damp wood scent the yard, leaving a bitter tang at the back of the throat.",
+    "discovery": "A brass signet lies pressed into the cool ash beneath the lowest smoking rack, its face recently scraped with a knife.",
+    "readAloud": "A low stone smokehouse stands beside a stacked wood shelter, blue smoke curling from its roof vent and open door around rows of hanging fish, hams and sausages."
   }
 ]
