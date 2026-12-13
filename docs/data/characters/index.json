@@ -1,5 +1,86 @@
 [
   {
+    "id": "ilyna-mossdapple",
+    "slug": "ilyna-mossdapple",
+    "name": "Ilyna Mossdapple",
+    "ancestry": "Human",
+    "role": "Outpost lichen dyer",
+    "group": "townsfolk",
+    "subtitle": "Colour without stripping the wood",
+    "summary": "Ilyna dyes the bright cloak panels worn by crews at a remote woodland outpost, greeting visitors with eager questions and stained hands. Her next commission depends on agreeing where she may gather lichen without stripping the protected trees around the camp.",
+    "tableNote": "Offer a dry swatch, compliment a visitor’s travelling clothes and explain three shades before remembering to ask their name. Say, “Come warm your hands; then tell me which colour you could spot through the trees.” She is initially friendly, helpful and talkative.",
+    "personality": "Initially friendly and curious, enthusiastic about practical colour and quick to share her workspace; she likes a clear agreement more than winning an argument.",
+    "motivations": "Finish visible winter cloak panels for outpost crews while keeping the woodland that supplies her craft healthy and respected.",
+    "adventureHook": "The outpost needs bright cloak panels before its next forest survey, but the warden has closed the usual lichen-gathering patch after crews stripped several living trees. Ilyna asks the party to help agree a different supply. Windfallen branches at an abandoned logging camp carry usable lichen, but the camp’s remaining wood is claimed as fuel by a hunter who has not heard about the survey. The party can visit with Ilyna, separate lichen-bearing branches from sound fuel and arrange a measured share, or offer the hunter a repaired cloak and help stacking the remaining wood. Ilyna can finish a smaller set of panels first if both parties agree to postpone the rest. A witnessed collection limit and marked branch pile give the warden a practical alternative to reopening the protected patch. The party’s work earns conspicuous cloth patches and a welcoming contact at the wilderness outpost.",
+    "locationIds": [
+      "hunters-cabin",
+      "abandoned-logging-camp",
+      "forest-clearing"
+    ],
+    "locationFit": [
+      "Remote woodland outpost dye sheds",
+      "Forest survey base camps",
+      "Protected woodland supply clearings"
+    ],
+    "roleCategoryIds": [
+      "merchants-crafters"
+    ],
+    "locationFitCategoryIds": [
+      "wilderness"
+    ],
+    "tags": [
+      "quest-giver",
+      "merchant"
+    ],
+    "imageAlt": "Friendly adult human outpost lichen dyer with warm brown skin, hazel eyes, curly dark hair tied in a loose bun and violet-stained fingers, wearing a moss-green wool tunic and undyed linen apron and holding a bright violet cloth swatch beside a dye tub at a woodland outpost.",
+    "portraitKey": "ilyna-mossdapple",
+    "portraitFit": "contain",
+    "image": "images/characters/ilyna-mossdapple.webp",
+    "tokenImage": "images/tokens/ilyna-mossdapple-token.webp",
+    "publishedAt": "2026-12-12T22:00:01-05:00"
+  },
+  {
+    "id": "dorrava-wickvault",
+    "slug": "dorrava-wickvault",
+    "name": "Dorrava Wickvault",
+    "ancestry": "Dwarf",
+    "role": "Outpost lantern-oil merchant",
+    "group": "townsfolk",
+    "subtitle": "Relief with a claim on next season",
+    "summary": "Dorrava welcomes wilderness crews to her oil store with hot drinks and cheerful offers of credit. She has hired an accomplice to burn the outpost’s communal reserve so its workers must accept her private supplies on punishing debt terms.",
+    "tableNote": "Pull up a spare stool, remember what a customer drinks and talk warmly about getting everyone through the season. Say, “Sit down, friend. We will find a way to keep your lamps lit.” She is initially friendly, helpful and reassuring.",
+    "personality": "Initially friendly and attentive, generous with small comforts and patient with questions; privately acquisitive, convinced that desperate customers are easier to bind than willing ones.",
+    "motivations": "Control next season’s outpost earnings through debt. She intends to destroy the crews’ shared reserve, then secure repayment claims against their future work rather than compete for ordinary sales.",
+    "adventureHook": "A storekeeper asks the party why Dorrava has prepared emergency credit contracts before anyone has reported a shortage. GM secret: she has paid an accomplice to burn the outpost’s communal supply shed while its keeper attends an evening meeting. Her own sealed reserve waits in a separate store, and the contracts claim a large share of the workers’ next season of earnings. A signed payment note in her accounts and a worker who overheard the arrangement connect her to the planned fire. Before the meeting, the party can warn the keeper, guard the shed, ask the witness to speak to the crews or confront the hired accomplice away from the supplies. Dorrava offers cheap oil if the party treats the plot as a private dispute; her prices do not undo the intended coercion. Keeping the communal reserve safe and making her terms public lets the crews refuse the debt and organize an honest purchase. The accomplice may testify in exchange for protection from her retaliation.",
+    "locationIds": [
+      "hunters-cabin",
+      "storeroom",
+      "forest-clearing"
+    ],
+    "locationFit": [
+      "Wilderness outpost supply stores",
+      "Remote forestry base camps",
+      "Seasonal expedition depots"
+    ],
+    "roleCategoryIds": [
+      "merchants-crafters",
+      "underworld"
+    ],
+    "locationFitCategoryIds": [
+      "wilderness"
+    ],
+    "tags": [
+      "antagonist",
+      "merchant"
+    ],
+    "imageAlt": "Friendly adult female dwarf outpost lantern-oil merchant with copper-brown skin, dark eyes, a broad face and long auburn hair in two thick braids, wearing a dark teal wool coat and burgundy scarf and holding a small sealed brass oil flask at a timber wilderness supply store.",
+    "portraitKey": "dorrava-wickvault",
+    "portraitFit": "contain",
+    "image": "images/characters/dorrava-wickvault.webp",
+    "tokenImage": "images/tokens/dorrava-wickvault-token.webp",
+    "publishedAt": "2026-12-12T22:00:00-05:00"
+  },
+  {
     "id": "erdrin-rimeweft",
     "slug": "erdrin-rimeweft",
     "name": "Erdrin Rimeweft",
