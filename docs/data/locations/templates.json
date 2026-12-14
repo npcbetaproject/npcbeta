@@ -1701,5 +1701,22 @@
     "flavour": "Blue smoke gathers beneath the rafters while fat hisses softly onto the coals. Salt, juniper and damp wood scent the yard, leaving a bitter tang at the back of the throat.",
     "discovery": "A brass signet lies pressed into the cool ash beneath the lowest smoking rack, its face recently scraped with a knife.",
     "readAloud": "A low stone smokehouse stands beside a stacked wood shelter, blue smoke curling from its roof vent and open door around rows of hanging fish, hams and sausages."
+  },
+  {
+    "id": "root-cellar",
+    "name": "Root Cellar",
+    "description": "An earth-sheltered chamber where households keep roots, fruit and preserves cool through changing seasons.",
+    "settings": [
+      "village",
+      "town",
+      "wilderness"
+    ],
+    "condition": "maintained",
+    "image": "images/locations/root-cellar-location.webp",
+    "imageAlt": "Painterly fantasy root cellar built into an orchard bank with open oak doors, mossy fieldstone, a turf roof, winter vegetables, apple crates, hanging garlic, storage crocks, woven baskets, straw, a lantern, a kitchen garden and a wooden carrying sled.",
+    "publishedAt": "2026-12-14T09:05:52-05:00",
+    "flavour": "Cold air settles beneath the arch while the lantern flame burns small and steady. Damp stone, straw and sharp onion skins mingle with the sweet scent of stored apples.",
+    "discovery": "Behind the lowest apple crate, a section of packed earth has been disturbed recently, exposing the corner of a waxed wooden box.",
+    "readAloud": "Turf and moss cover a low stone cellar whose open plank doors reveal crates of winter vegetables, apple baskets and rows of sealed crocks."
   }
 ]
