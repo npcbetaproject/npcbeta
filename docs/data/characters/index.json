@@ -1,5 +1,86 @@
 [
   {
+    "id": "kordra-knotscale",
+    "slug": "kordra-knotscale",
+    "name": "Kordra Knotscale",
+    "ancestry": "Orc",
+    "role": "Ruin rope measurer",
+    "group": "townsfolk",
+    "subtitle": "The landing beyond the last measure",
+    "summary": "Kordra measures and accounts for the ropes used by crews exploring an ancient dungeon, greeting interruptions with distracted professionalism. Her tally shows that the expedition’s longest rope cannot reach the landing marked on its copied map.",
+    "tableNote": "Keep counting wooden measure pegs, raise one finger for silence and finish the count before answering. Say, “One moment. The rope will not grow because you are in a hurry.” She is initially indifferent, busy and matter-of-fact.",
+    "personality": "Initially indifferent to titles and adventure stories; patient with careful questions, exact about shared equipment and dryly amused by confident guesses.",
+    "motivations": "Get the expedition into the lower halls with an honest equipment plan, and keep an attractive map from becoming a promise nobody can safely fulfill.",
+    "adventureHook": "Kordra asks the party to delay a descent after comparing the expedition’s rope tally with a copied dungeon plan. The rope is sound but too short, and the plan’s marked landing was a temporary work platform removed years ago. An older floor sketch shows a service stair behind the former guardroom instead. The party can compare that sketch with surviving wall marks, ask the crew who copied the newer plan or explore the stair approach with Kordra before anyone commits to the shaft. A survey team using the guardroom as a work space will clear its stacked drawing boards if the party helps move them to a dry alcove. If the stair is impassable, Kordra accepts postponing the lower survey and borrowing properly measured equipment from a later expedition. Correcting the shared map and agreeing a usable approach earn her help accounting for equipment recovered elsewhere in the ruins.",
+    "locationIds": [
+      "guardroom",
+      "servants-passage",
+      "forgotten-storeroom"
+    ],
+    "locationFit": [
+      "Ancient dungeon survey camps",
+      "Ruined service stair approaches",
+      "Excavation equipment alcoves"
+    ],
+    "roleCategoryIds": [
+      "workers-services"
+    ],
+    "locationFitCategoryIds": [
+      "dungeons-ruins"
+    ],
+    "tags": [
+      "quest-giver"
+    ],
+    "imageAlt": "Indifferent adult female orc ruin rope measurer with slate-olive skin, brown eyes, short lower tusks and dark hair in two practical braids, wearing a muted blue wool work coat and leather shoulder harness and holding a coiled rope and wooden measure pegs in an ancient dungeon survey alcove.",
+    "portraitKey": "kordra-knotscale",
+    "portraitFit": "contain",
+    "image": "images/characters/kordra-knotscale.webp",
+    "tokenImage": "images/tokens/kordra-knotscale-token.webp",
+    "publishedAt": "2026-12-13T22:00:01-05:00"
+  },
+  {
+    "id": "thalen-ashcenser",
+    "slug": "thalen-ashcenser",
+    "name": "Thalen Ashcenser",
+    "ancestry": "Human",
+    "role": "Dungeon incense merchant",
+    "group": "townsfolk",
+    "subtitle": "Directions bought with someone else’s way home",
+    "summary": "Thalen sells incense beside a shrine deep in an ancient dungeon, answering visitors with suspicious, cutting remarks. He secretly feeds their recent route memories to the shrine in return for directions toward a hidden treasure vault.",
+    "tableNote": "Draw the censer closer, look visitors over and answer a simple question as though it were an accusation. Say, “If you distrust my stock, keep your coins and stop wasting my air.” He is initially hostile, defensive and mocking.",
+    "personality": "Initially hostile toward scrutiny and interruptions; proud of his stock, quick to notice uncertainty and willing to rob other people of their bearings for a private advantage.",
+    "motivations": "Locate a sealed treasure vault by paying an ancient shrine with memories taken from dungeon visitors. He knows his customers may lose their way, but values the shrine’s answers above their return journeys.",
+    "adventureHook": "An adult explorer asks the party for help after buying Thalen’s incense and forgetting the last hour of the route back to camp. GM secret: smoke offered in the shrine’s stone bowl draws a nearby visitor’s recent route memory into a black glass bead; the shrine then gives Thalen one spoken clue toward its hidden vault. He advertises the offering as a harmless custom and keeps the beads in a divided cedar box. Covering the bowl stops further theft. Holding a bead lets its original owner recognize and recover the missing memory, leaving the bead clear; labels on the box record the crews he served. The party can compare willing customers’ accounts, inspect the bowl during a demonstration or secure the box before another crew arrives. Thalen offers his collected vault clues for silence, but the affected explorers still need their memories restored and a checked route home. Recovering the beads, warning later crews and exposing the false custom stop his immediate trade without requiring anyone else to make an offering.",
+    "locationIds": [
+      "ritual-chamber",
+      "burial-vault",
+      "ruined-archive"
+    ],
+    "locationFit": [
+      "Ancient dungeon shrine chambers",
+      "Ruined underground pilgrimage halls",
+      "Abandoned vault antechambers"
+    ],
+    "roleCategoryIds": [
+      "merchants-crafters",
+      "scholars-magic",
+      "underworld"
+    ],
+    "locationFitCategoryIds": [
+      "dungeons-ruins"
+    ],
+    "tags": [
+      "antagonist",
+      "merchant"
+    ],
+    "imageAlt": "Hostile adult male human dungeon incense merchant with deep brown skin, narrow gray eyes, close-cropped graying black hair and a short trimmed beard, wearing a burnt-ochre wool robe and charcoal scarf and holding an unlit bronze censer beside an ancient stone shrine.",
+    "portraitKey": "thalen-ashcenser",
+    "portraitFit": "contain",
+    "image": "images/characters/thalen-ashcenser.webp",
+    "tokenImage": "images/tokens/thalen-ashcenser-token.webp",
+    "publishedAt": "2026-12-13T22:00:00-05:00"
+  },
+  {
     "id": "ilyna-mossdapple",
     "slug": "ilyna-mossdapple",
     "name": "Ilyna Mossdapple",
