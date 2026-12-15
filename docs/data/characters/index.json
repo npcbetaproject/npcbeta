@@ -1,5 +1,85 @@
 [
   {
+    "id": "dovella-cupstride",
+    "slug": "dovella-cupstride",
+    "name": "Dovella Cupstride",
+    "ancestry": "Gnome",
+    "role": "Taproom tray carrier",
+    "group": "townsfolk",
+    "subtitle": "A path between the reunion tables",
+    "summary": "Dovella carries crowded trays through a busy taproom and greets new arrivals with cheerful questions. A long-awaited reunion has pushed its tables across the serving aisle, leaving hot meals stranded at the kitchen door.",
+    "tableNote": "Count cups on your fingers, ask after someone’s journey and offer to remember their order before they finish it. Say, “Come through, dears. I can remember twelve drinks if I can reach the table.” She is initially friendly, helpful and talkative.",
+    "personality": "Initially friendly and eager to include newcomers; nimble with a tray, delighted by familiar faces and good at noticing who has been left without a meal.",
+    "motivations": "Get everyone fed while keeping the reunion together, and persuade guests that a shared aisle helps the gathering rather than spoiling it.",
+    "adventureHook": "Dovella asks the party to help clear a serving route before the kitchen’s next trays are ready. Reunion guests have joined their tables across the aisle; one family wants to stay beside an older relative, while another group has stacked travel chests under the only spare bench. The party can ask the innkeeper for temporary chest storage, help move the bench so everyone remains within conversation or arrange a short pause while the first hot meals pass through. Dovella can serve the room in two rounds if the guests agree on which tables need food first. She refuses to carry hot dishes over seated heads and welcomes a plan that leaves a clear route to the door. A workable arrangement earns a meal, introductions to returning travelers and a taproom contact who remembers the party’s usual order.",
+    "locationIds": [
+      "tavern",
+      "inn",
+      "courtyard"
+    ],
+    "locationFit": [
+      "Busy reunion taprooms",
+      "Inn dining rooms",
+      "Courtyard overflow tables"
+    ],
+    "roleCategoryIds": [
+      "hospitality-entertainment"
+    ],
+    "locationFitCategoryIds": [
+      "settlements"
+    ],
+    "tags": [
+      "quest-giver"
+    ],
+    "imageAlt": "Friendly adult female gnome taproom tray carrier with cinnamon-brown skin, freckles, lively green eyes and curly auburn hair tied under a red headscarf, wearing a cream blouse and forest-green apron and carrying a brass tray of cups below her face in a crowded but softly focused timber taproom.",
+    "portraitKey": "dovella-cupstride",
+    "portraitFit": "contain",
+    "image": "images/characters/dovella-cupstride.webp",
+    "tokenImage": "images/tokens/dovella-cupstride-token.webp",
+    "publishedAt": "2026-12-14T22:00:01-05:00"
+  },
+  {
+    "id": "pervin-wickerhush",
+    "slug": "pervin-wickerhush",
+    "name": "Pervin Wickerhush",
+    "ancestry": "Halfling",
+    "role": "Taproom chair renter",
+    "group": "townsfolk",
+    "subtitle": "The privacy he rents by the hour",
+    "summary": "Pervin rents chairs and screened meeting booths to taprooms, treating customers with distracted professionalism. He secretly listens to sitting councillors seeking re-election through concealed speaking tubes and uses their conversations to force votes for control of a threatened neighborhood.",
+    "tableNote": "Check a chair leg, quote the rental period and keep your eyes on a seating plan while visitors explain themselves. Say, “Four seats, one screen, payment before the meeting. The rest is your business.” He is initially indifferent, busy and strictly transactional.",
+    "personality": "Initially indifferent to status and gossip in public; meticulous about furniture, patient about delayed ambitions and privately willing to turn other people’s fear into political authority.",
+    "motivations": "Force a council lease that gives him control of the neighborhood where his family and former tenants face clearance. His grievance is understandable, but he means to secure the votes through blackmail and decide for himself who may return.",
+    "adventureHook": "An incumbent councillor seeking re-election asks the party for help after receiving a demand that quotes a private conversation held in one of Pervin’s rented taproom booths. GM secret: he fits the screens over old speaking-tube mouths and pays two attendants to keep the adjoining service alcove clear while a copyist records the meetings. Before the next council sitting, he intends to make several of those councillors promise votes for a long lease that would put his threatened former neighborhood under his personal control. Rental plans, dated demands and the copyist’s payment tally connect the meetings to his scheme; the private conversations need not be published to establish the extortion. His practical weakness is the tube’s brass shutter beneath a removable booth seat: closing it stops further listening. His allies among the former tenants also expect open accounts and may withdraw their support if shown his secret intimidation expenses. The party can help a willing councillor document a new demand, inspect a rented booth with the taproom owner’s permission, secure the service alcove or offer the copyist protection for testimony. Pervin offers to destroy one councillor’s notes for a single vote, but protecting all the targets and recovering the copies can stop the immediate coercion. An honest neighborhood petition remains possible without granting him control through frightened votes.",
+    "locationIds": [
+      "tavern",
+      "inn",
+      "servants-passage"
+    ],
+    "locationFit": [
+      "Taproom private meeting booths",
+      "Inn furniture stores",
+      "Back-room council gatherings"
+    ],
+    "roleCategoryIds": [
+      "merchants-crafters",
+      "underworld"
+    ],
+    "locationFitCategoryIds": [
+      "settlements"
+    ],
+    "tags": [
+      "antagonist",
+      "merchant"
+    ],
+    "imageAlt": "Indifferent adult male halfling taproom chair renter with fair weathered skin, gray-blue eyes, thinning curly chestnut hair and a neat mustache, wearing a russet waistcoat over a slate-blue shirt and holding a folded seating plan beside a woven meeting screen and wooden chair in a taproom.",
+    "portraitKey": "pervin-wickerhush",
+    "portraitFit": "contain",
+    "image": "images/characters/pervin-wickerhush.webp",
+    "tokenImage": "images/tokens/pervin-wickerhush-token.webp",
+    "publishedAt": "2026-12-14T22:00:00-05:00"
+  },
+  {
     "id": "kordra-knotscale",
     "slug": "kordra-knotscale",
     "name": "Kordra Knotscale",
