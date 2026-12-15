@@ -1718,5 +1718,21 @@
     "flavour": "Cold air settles beneath the arch while the lantern flame burns small and steady. Damp stone, straw and sharp onion skins mingle with the sweet scent of stored apples.",
     "discovery": "Behind the lowest apple crate, a section of packed earth has been disturbed recently, exposing the corner of a waxed wooden box.",
     "readAloud": "Turf and moss cover a low stone cellar whose open plank doors reveal crates of winter vegetables, apple baskets and rows of sealed crocks."
+  },
+  {
+    "id": "village-pound",
+    "name": "Village Pound",
+    "description": "A secure public enclosure where stray, trespassing or impounded livestock are held until their owners pay fees or prove ownership.",
+    "settings": [
+      "village",
+      "town"
+    ],
+    "condition": "maintained",
+    "image": "images/locations/village-pound-location.webp",
+    "imageAlt": "Painterly fantasy village pound with a low fieldstone enclosure, locked oak gate, open timber shelter, stone trough, hay rack, hitching rail, keeper’s equipment, a shaggy brown cow and a small grey donkey beside a muddy village common.",
+    "publishedAt": "2026-12-15T08:49:21-05:00",
+    "flavour": "Hooves shift in the trampled mud while the gate chain gives an occasional iron clink. Wet stone, hay and animal breath thicken the cold morning air.",
+    "discovery": "One brass ownership tag in the keeper’s basket has been filed smooth, though a fresh cord remains tied through its hole.",
+    "readAloud": "A locked oak gate closes a low stone enclosure where a shaggy cow and grey donkey stand beside a trough, hay rack and open timber shelter."
   }
 ]
