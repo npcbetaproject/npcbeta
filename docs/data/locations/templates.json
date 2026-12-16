@@ -1734,5 +1734,22 @@
     "flavour": "Hooves shift in the trampled mud while the gate chain gives an occasional iron clink. Wet stone, hay and animal breath thicken the cold morning air.",
     "discovery": "One brass ownership tag in the keeper’s basket has been filed smooth, though a fresh cord remains tied through its hole.",
     "readAloud": "A locked oak gate closes a low stone enclosure where a shaggy cow and grey donkey stand beside a trough, hay rack and open timber shelter."
+  },
+  {
+    "id": "pesthouse",
+    "name": "Pesthouse",
+    "description": "A detached isolation ward where people with contagious illness are lodged, fed and cared for away from crowded streets.",
+    "settings": [
+      "village",
+      "town",
+      "city"
+    ],
+    "condition": "maintained",
+    "image": "images/locations/pesthouse-location.webp",
+    "imageAlt": "Painterly fantasy pesthouse with a low limewashed ward, shuttered windows, open fenced forecourt, covered washing stand, rain barrel, boiled linens, herb bundles, lidded pails, stacked firewood and an attendant shelter beside wet fields.",
+    "publishedAt": "2026-12-16T09:15:53-05:00",
+    "flavour": "Rainwater taps from the eaves while clean linen stirs on the drying rack. Boiled soap, damp plaster and bitter herbs sharpen the cool air beyond the gate.",
+    "discovery": "One lidded pail bears a fresh wax seal, but the cord around its handle has been cut and retied with a different knot.",
+    "readAloud": "Beyond an open fence stands a low limewashed ward with shuttered windows, a handbell at the door and a tidy yard of wash tubs, drying linen and covered pails."
   }
 ]
