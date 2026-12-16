@@ -1,5 +1,86 @@
 [
   {
+    "id": "mirella-sedgepot",
+    "slug": "mirella-sedgepot",
+    "name": "Mirella Sedgepot",
+    "ancestry": "Human",
+    "role": "Market snail seller",
+    "group": "townsfolk",
+    "subtitle": "Small escapees beneath the stalls",
+    "summary": "Mirella sells edible snails from covered earthenware pots at an open-air produce market. She greets unfamiliar hands with suspicion after a loose lid lets her prized breeding snails escape beneath neighboring stalls.",
+    "tableNote": "Hold a pot close, inspect offered hands and interrupt anyone who reaches toward the stock. Say, “Mind your boots. You can help when you stop poking at everything.” She is initially hostile and defensive; careful work earns her grudging trust.",
+    "personality": "Initially hostile, sharp-tongued and suspicious of careless strangers; painstaking with her animals and quietly proud of remembering which customers prefer the smallest snails.",
+    "motivations": "Recover her breeding stock, protect her neighbors’ produce and prove that her modest stall deserves as much care as the expensive booths beside it.",
+    "adventureHook": "Mirella asks the party to watch their feet while she searches for six large, pale-shelled breeding snails. A cracked lid has let them follow a wet trail from her pot to the shaded undersides of two produce stalls. With the stallholders’ permission, the party can lift empty crates, place damp cabbage leaves beside the trail or hold back a handcart until the snails are gathered. Mirella recognizes her stock by the small blue dots painted on their shells; ordinary unmarked snails belong in the market garden, not her breeding pot. One marked snail clings beneath a melon crate due to leave with a customer, giving the party a reason to catch up with the cart and ask for a look. She snaps at anyone who drags a full crate through the trail, but accepts a careful plan and apologizes gruffly if she blamed the wrong person. Returning the six earns a savory supper, a sturdy covered pot and a market contact who notices where carts go.",
+    "locationIds": [
+      "market-square",
+      "general-store",
+      "courtyard"
+    ],
+    "locationFit": [
+      "Open-air produce markets",
+      "Shaded stall rows",
+      "Market courtyard stalls"
+    ],
+    "roleCategoryIds": [
+      "merchants-crafters"
+    ],
+    "locationFitCategoryIds": [
+      "settlements"
+    ],
+    "tags": [
+      "merchant",
+      "quest-giver"
+    ],
+    "imageAlt": "Suspicious older human market snail seller with olive-brown skin, dark eyes and a gray-streaked dark braid, wearing a faded blue waistcoat, cream sleeves and mustard neckcloth, holding a lidded earthenware pot below her face at an open-air produce stall.",
+    "portraitKey": "mirella-sedgepot",
+    "portraitFit": "contain",
+    "image": "images/characters/mirella-sedgepot.webp",
+    "tokenImage": "images/tokens/mirella-sedgepot-token.webp",
+    "publishedAt": "2026-12-15T22:00:01-05:00"
+  },
+  {
+    "id": "eldren-velvetwing",
+    "slug": "eldren-velvetwing",
+    "name": "Eldren Velvetwing",
+    "ancestry": "Elf",
+    "role": "Market moth breeder",
+    "group": "townsfolk",
+    "subtitle": "A welcome that comes with a ward",
+    "summary": "Eldren breeds decorative moths and sells cedar protection charms from a cheerful booth in an open-air cloth market. He secretly releases spell-bred wool moths into rival stalls so frightened traders will buy his exclusive protection contracts.",
+    "tableNote": "Welcome newcomers by name if possible, offer a seat and admire the weave of a cloak before showing a charm. Say, “Lovely cloth. Let me help you keep it that way.” He is initially friendly, helpful and eager to explain his craft.",
+    "personality": "Initially friendly and attentive, delighted by delicate wing patterns and generous with useful advice; he treats the livelihoods he destroys as an acceptable price for making his own workshop indispensable.",
+    "motivations": "Win exclusive moth-protection contracts across the cloth market and finance a permanent breeding house after a wealthy patron withdrew support. He wants his craft respected, but chooses sabotage and dependency rather than earning the traders’ trust.",
+    "adventureHook": "A cloth seller asks the party why fresh holes appear only in stalls that refuse Eldren’s protection contract. GM secret: his spell-bred adult wool moths can consume woven cloth overnight. A paid runner hides release boxes beneath sample tables, while Eldren keeps the breeding cages in a rented storeroom and records each targeted stall beside the next sales visit. He plans a larger release before the seasonal cloth fair, when traders cannot afford to close. His genuine cedar-core charms repel the moths, but that is also his weakness: a continuous line of fresh cedar shavings keeps them from crossing it. The party can borrow a charm, compare it with shavings from a woodcarver and surround an affected table before collecting the moths in a covered box. A runner’s delivery list, matching release boxes and the marked sales book connect the damage to his booth. Securing the breeding cages prevents another release without harming the ordinary decorative moths he also raises. Eldren offers free protection to one stall for silence; the party can instead demand every release box, protect the runner’s testimony and arrange independent cedar supplies for the market. His wish to exhibit his finest harmless moths at the fair gives him a reason to negotiate, though admiration does not repair the cloth he destroyed.",
+    "locationIds": [
+      "market-square",
+      "storeroom",
+      "woodcarvers-workshop"
+    ],
+    "locationFit": [
+      "Open-air cloth markets",
+      "Moth display booths",
+      "Market breeding storerooms"
+    ],
+    "roleCategoryIds": [
+      "merchants-crafters",
+      "underworld"
+    ],
+    "locationFitCategoryIds": [
+      "settlements"
+    ],
+    "tags": [
+      "merchant",
+      "antagonist"
+    ],
+    "imageAlt": "Welcoming mature male elf market moth breeder with deep brown skin, amber eyes, long pointed ears and silver hair swept into a low braid, wearing a teal coat with ochre trim and holding a small closed mesh-sided moth case below his face at an open-air cloth market.",
+    "portraitKey": "eldren-velvetwing",
+    "portraitFit": "contain",
+    "image": "images/characters/eldren-velvetwing.webp",
+    "tokenImage": "images/tokens/eldren-velvetwing-token.webp",
+    "publishedAt": "2026-12-15T22:00:00-05:00"
+  },
+  {
     "id": "dovella-cupstride",
     "slug": "dovella-cupstride",
     "name": "Dovella Cupstride",
