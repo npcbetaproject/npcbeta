@@ -1,5 +1,82 @@
 [
   {
+    "id": "sabra-kettlestitch",
+    "slug": "sabra-kettlestitch",
+    "name": "Sabra Kettlestitch",
+    "ancestry": "Dwarf",
+    "role": "Shrine kneeler upholsterer",
+    "group": "townsfolk",
+    "subtitle": "The pattern under the patch",
+    "summary": "Sabra repairs the cushions that pilgrims kneel on in a shrine’s stone antechamber. She keeps working as visitors speak, stopping only to check whether they have brought the missing paper pattern for the last row.",
+    "tableNote": "Measure a seam before looking up and ask visitors to lay their evidence where it will not snag the thread. Say, “On the bench. If it fits, I’ll pay the assist fee.” She is initially indifferent and strictly businesslike.",
+    "personality": "Initially indifferent, absorbed in exact workmanship and impatient with guesswork. She judges help by what gets done and gives apprentices full credit for good work.",
+    "motivations": "Finish the kneelers before the pilgrimage service and preserve her apprentice’s fitted design, which makes the nearest row easier to use for visitors with stiff knees.",
+    "adventureHook": "Sabra offers a flat fee to recover a missing paper pattern before the evening service. An apprentice last used it while fitting the corner kneeler. A matching strip of paper still shows beneath a loose tack on the old cover, suggesting the pattern was folded into its lining when a helper stacked the bench for cleaning. The party can ask the helper which bench was moved, match worn nail holes to the apprentice’s numbered sketch or persuade the shrine attendant to let Sabra lift a single seam. Opening the wrong cushion costs time and spoils finished work. If the paper tears, Sabra can recover the shape from its surviving edge and the apprentice’s measurements. Completing the repair earns the fee and Sabra’s practical recommendation to the shrine steward.",
+    "locationIds": [
+      "chapel",
+      "courtyard"
+    ],
+    "locationFit": [
+      "Shrine antechambers",
+      "Chapel repair benches"
+    ],
+    "roleCategoryIds": [
+      "merchants-crafters"
+    ],
+    "locationFitCategoryIds": [
+      "settlements"
+    ],
+    "tags": [
+      "merchant",
+      "quest-giver"
+    ],
+    "imageAlt": "Mature dwarf upholsterer with warm umber skin, heavy brows, short gray curls and dark eyes, wearing a plum work vest over a linen shirt and holding a stitched moss-green kneeler cushion in a stone shrine.",
+    "portraitKey": "sabra-kettlestitch",
+    "portraitFit": "contain",
+    "image": "images/characters/sabra-kettlestitch.webp",
+    "tokenImage": "images/tokens/sabra-kettlestitch-token.webp",
+    "publishedAt": "2026-12-16T22:00:01-05:00"
+  },
+  {
+    "id": "odgar-crustvault",
+    "slug": "odgar-crustvault",
+    "name": "Odgar Crustvault",
+    "ancestry": "Dwarf",
+    "role": "Temple fast-day cook",
+    "group": "townsfolk",
+    "subtitle": "The weight of an offering",
+    "summary": "Odgar prepares simple fast-day meals in the temple kitchen and impatiently sends questions back to the courtyard. He uses invented penalties to confiscate pilgrims’ heirlooms and hides them inside hollow offering loaves for a fence to collect.",
+    "tableNote": "Cut off questions with the back of a floury hand and stand between visitors and the cooling rack. Say, “Read the rules again. You can complain after the last bell.” He is initially hostile, suspicious and dismissive.",
+    "personality": "Initially hostile and defensive about his kitchen, especially around pilgrims who know the actual rules. He takes pride in feeding people who cannot pay, but resents the trustees who keep cutting the kitchen’s allotment.",
+    "motivations": "Keep his kitchen open by selling what he takes from travelers. He is also saving a private share against dismissal, even as his false penalties drive hungry pilgrims away.",
+    "adventureHook": "A pilgrim asks the party to retrieve a family pendant before the last bell. Odgar claimed it as a penalty for bringing cheese into the courtyard. The posted fast applies only to meals eaten in the inner hall. GM secret: he puts confiscated valuables into the hollow display loaves on the cooling rack, and a fence collects those marked with a second notch. The party can compare the written rule with his demand, ask the steward to witness an inspection or persuade the porter to delay the collection. The notched loaves are heavier than the empty display loaves, and one rattles if tipped. Odgar offers the pendant back if the party leaves the rest alone. An inventory witnessed by the affected pilgrims can return every piece, and the steward can keep the kitchen serving while the trustees hear the complaint.",
+    "locationIds": [
+      "chapel",
+      "kitchen-and-pantry",
+      "courtyard"
+    ],
+    "locationFit": [
+      "Temple kitchens",
+      "Chapel courtyards"
+    ],
+    "roleCategoryIds": [
+      "hospitality-entertainment",
+      "underworld"
+    ],
+    "locationFitCategoryIds": [
+      "settlements"
+    ],
+    "tags": [
+      "antagonist"
+    ],
+    "imageAlt": "Broad older dwarf cook with ruddy skin, a cropped black beard streaked with white and a bald crown, wearing a rust tunic and flour-dusted leather apron and holding a scored offering loaf at a temple kitchen counter.",
+    "portraitKey": "odgar-crustvault",
+    "portraitFit": "contain",
+    "image": "images/characters/odgar-crustvault.webp",
+    "tokenImage": "images/tokens/odgar-crustvault-token.webp",
+    "publishedAt": "2026-12-16T22:00:00-05:00"
+  },
+  {
     "id": "mirella-sedgepot",
     "slug": "mirella-sedgepot",
     "name": "Mirella Sedgepot",
