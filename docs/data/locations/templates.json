@@ -1751,5 +1751,22 @@
     "flavour": "Rainwater taps from the eaves while clean linen stirs on the drying rack. Boiled soap, damp plaster and bitter herbs sharpen the cool air beyond the gate.",
     "discovery": "One lidded pail bears a fresh wax seal, but the cord around its handle has been cut and retied with a different knot.",
     "readAloud": "Beyond an open fence stands a low limewashed ward with shuttered windows, a handbell at the door and a tidy yard of wash tubs, drying linen and covered pails."
+  },
+  {
+    "id": "midden-yard",
+    "name": "Midden Yard",
+    "description": "A managed refuse yard where household waste is sorted for salvage, composting, ash disposal or removal beyond the settlement.",
+    "settings": [
+      "village",
+      "town",
+      "city"
+    ],
+    "condition": "maintained",
+    "image": "images/locations/midden-yard-location.webp",
+    "imageAlt": "Painterly fantasy midden yard enclosed by fieldstone walls with a timber gate, covered compost bays, ash bin, sorting table, runoff channel, refuse cart, lidded barrels, salvage timber and wicker baskets of bone, cloth, metal scraps and broken pottery after rain.",
+    "publishedAt": "2026-12-17T08:36:18-05:00",
+    "flavour": "Rain beads on the sorting table while water murmurs through the stone-lined drain. Damp straw, cold ash and turned earth mingle in the air beneath the sheds.",
+    "discovery": "The scrap-metal basket contains the snapped halves of three matching lock plates, each filed clean around the keyhole.",
+    "readAloud": "Low stone walls enclose a muddy work yard of covered compost bays, lidded barrels, an ash bin and baskets sorted with bone, cloth, metal and broken pottery."
   }
 ]
