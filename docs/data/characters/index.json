@@ -1,5 +1,83 @@
 [
   {
+    "id": "marn-flintlintel",
+    "slug": "marn-flintlintel",
+    "name": "Marn Flintlintel",
+    "ancestry": "Troll",
+    "role": "Estate gate porter",
+    "group": "townsfolk",
+    "subtitle": "Names off the board",
+    "summary": "Marn admits guests through a noble estate’s gatehouse and treats a missing guest board as a slow day at work. The troll blocks the wicket with one long arm and asks arrivals for evidence of their invitation.",
+    "tableNote": "Keep sanding a wooden tally peg while people introduce themselves. Ask for one fact at a time, as though they are an hour early for a routine delivery. Say, “Name. Sponsor. Somewhere to sit while I check.”",
+    "personality": "Marn is initially indifferent and visibly bored. He remembers the small kindnesses guests show the service staff and cares about a fair rule once somebody makes it his business.",
+    "motivations": "Keep unlisted collectors away from the estate’s wards, and finish a quiet shift without making guests rely on which faces he happens to remember.",
+    "adventureHook": "The party arrives for a hearing and finds Marn turning everyone away. A stable hand saw a courier take the guest board to the courtyard, where a junior herald needed its names to correct the seating. A discarded brass peg leads to the spare desks. Bring the board back, ask the herald to countersign the party’s invitation, or persuade Marn to escort one speaker to the hall while the rest wait. He knows the old sponsor marks and can spot a guest added in fresh chalk. Force the gate and he drops the portcullis and holds the passage himself. After a fair resolution he offers to testify about who crossed the threshold that day.",
+    "locationIds": [
+      "gatehouse",
+      "courtyard",
+      "great-hall"
+    ],
+    "locationFit": [
+      "Estate gatehouses",
+      "Noble household courtyards"
+    ],
+    "roleCategoryIds": [
+      "military-authority",
+      "workers-services"
+    ],
+    "locationFitCategoryIds": [
+      "castles-estates"
+    ],
+    "tags": [
+      "quest-giver"
+    ],
+    "imageAlt": "Broad slate-green troll with a long nose, heavy-lidded amber eyes, and blunt lower tusks, wearing a moss-green tabard over a slate quilted coat and holding a wooden tally peg in a stone gatehouse.",
+    "portraitKey": "marn-flintlintel",
+    "portraitFit": "contain",
+    "image": "images/characters/marn-flintlintel.webp",
+    "tokenImage": "images/tokens/marn-flintlintel-token.webp",
+    "publishedAt": "2026-12-17T22:00:01-05:00"
+  },
+  {
+    "id": "yrsa-brineclasp",
+    "slug": "yrsa-brineclasp",
+    "name": "Yrsa Brineclasp",
+    "ancestry": "Selkie",
+    "role": "Estate bath steward",
+    "group": "townsfolk",
+    "subtitle": "A charter paid in pelts",
+    "summary": "Yrsa manages a coastal duchess’s private baths with patient efficiency. She trades other selkies’ stolen seal pelts for a residence charter that would give her own family the right to stay ashore.",
+    "tableNote": "Keep counting folded towels during introductions, speak in even terms of price and access, and allow awkward silences to do the bargaining. Say, “The bath is booked. If you came for a cloak, show me the receipt.”",
+    "personality": "Yrsa is initially indifferent and strictly transactional. She has a dry sense of humor about court etiquette, keeps every promise she writes down, and cultivates the habit of leaving her cruelest terms unwritten.",
+    "motivations": "Secure a home above the tide for her aging family. After seeing an earlier household eviction, she looks for a permanent guarantee from the duchess, even at the cost of other selkies’ freedom.",
+    "adventureHook": "A guest begs the party to recover her stolen pelt before the duchess’s steward collects a locked chest after dinner. GM secret: Yrsa has supplied three pelts to the duchess, who lends them back for guarded dives to a wrecked royal cargo and demands them back after each dive. Yrsa uses her cloakroom keys and a paid attendant to select victims. Each pelt has a matching receipt stub in the bath ledger, but Yrsa keeps a second ledger with the owners’ names in the servants’ passage. Expose the bargain with both ledgers, ask the court to hear the owners, or offer Yrsa sworn testimony for a lawful residence petition if she returns the pelts. The duchess has promised a signature only upon delivery of the cargo, so handing over the chest may still leave Yrsa’s family with nothing. If cornered at the baths, Yrsa bolts the passage and calls the household guards. In seawater she can put on her own hidden pelt and swim as a seal, which makes the ferry stairs an escape route if the party leaves them open.",
+    "locationIds": [
+      "servants-passage",
+      "great-hall",
+      "docks-ferry-landing"
+    ],
+    "locationFit": [
+      "Private estate baths",
+      "Coastal court service passages"
+    ],
+    "roleCategoryIds": [
+      "workers-services",
+      "underworld"
+    ],
+    "locationFitCategoryIds": [
+      "castles-estates"
+    ],
+    "tags": [
+      "antagonist"
+    ],
+    "imageAlt": "Mature selkie woman in human form with tawny brown skin, black eyes, silver-streaked black hair in a low knot and pale seal-like freckles, wearing a teal steward’s coat with a ring of bronze cloakroom keys at her chest in a noble bathhouse.",
+    "portraitKey": "yrsa-brineclasp",
+    "portraitFit": "contain",
+    "image": "images/characters/yrsa-brineclasp.webp",
+    "tokenImage": "images/tokens/yrsa-brineclasp-token.webp",
+    "publishedAt": "2026-12-17T22:00:00-05:00"
+  },
+  {
     "id": "sabra-kettlestitch",
     "slug": "sabra-kettlestitch",
     "name": "Sabra Kettlestitch",
