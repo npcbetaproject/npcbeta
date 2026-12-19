@@ -1784,5 +1784,22 @@
     "flavour": "Rain ticks against the canvas awning while wet rope creaks around the mooring posts. Lamp oil, damp wood and sealing wax sharpen the cool air above the quay.",
     "discovery": "One lead customs seal on a grain sack bears the correct stamp but is threaded through a cord whose cut ends have been neatly spliced.",
     "readAloud": "A low timber-and-stone office faces the water beside a covered inspection bench hung with a balance scale, its ledger open among sealed sacks and stacked crates."
+  },
+  {
+    "id": "boatbuilders-yard",
+    "name": "Boatbuilder’s Yard",
+    "description": "A waterside work yard where small vessels are framed, planked, caulked and launched from a timber slipway.",
+    "settings": [
+      "village",
+      "town",
+      "city"
+    ],
+    "condition": "maintained",
+    "image": "images/locations/boatbuilders-yard-location.webp",
+    "imageAlt": "Painterly fantasy boatbuilder’s yard beside calm water with a half-built clinker hull on trestles, exposed oak ribs, rain-dark planks, iron clamps, hand tools, pitch pots, coils of rope, an open timber shed and a muddy slipway.",
+    "publishedAt": "2026-12-19T09:00:00-05:00",
+    "flavour": "Rainwater drips from the half-fitted planks while rope tackles creak beneath the work shed. Fresh-cut oak, wet hemp and warm pitch sharpen the cool air above the shore.",
+    "discovery": "One newly fitted hull plank conceals a shallow carved compartment, its edges dusted with sawdust that has not yet settled.",
+    "readAloud": "A small hull rests on trestles beside a timber slipway, its exposed ribs surrounded by stacked planks, iron clamps, hand tools and a low open work shed."
   }
 ]
