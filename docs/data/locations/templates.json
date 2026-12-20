@@ -1801,5 +1801,22 @@
     "flavour": "Rainwater drips from the half-fitted planks while rope tackles creak beneath the work shed. Fresh-cut oak, wet hemp and warm pitch sharpen the cool air above the shore.",
     "discovery": "One newly fitted hull plank conceals a shallow carved compartment, its edges dusted with sawdust that has not yet settled.",
     "readAloud": "A small hull rests on trestles beside a timber slipway, its exposed ribs surrounded by stacked planks, iron clamps, hand tools and a low open work shed."
+  },
+  {
+    "id": "fullers-mill",
+    "name": "Fuller’s Mill",
+    "description": "A water-powered workshop where woven wool is washed, beaten and stretched to make dense, durable cloth.",
+    "settings": [
+      "village",
+      "town",
+      "city"
+    ],
+    "condition": "maintained",
+    "image": "images/locations/fullers-mill-location.webp",
+    "imageAlt": "Painterly fantasy fuller’s mill beside a narrow millrace with a wooden waterwheel, timber fulling hammers pounding wet wool in open troughs, stretched broadcloth on hooked tenter frames, folded cloth, baskets of fleece and a rain-dark timber-and-stone workshop.",
+    "publishedAt": "2026-12-20T08:47:57-05:00",
+    "flavour": "The waterwheel groans beneath the rush of the stream, setting the heavy beat of the mill. Wet wool, wood ash and sharp soapwort thicken the damp air around the frames.",
+    "discovery": "One finished bolt feels heavier along a handspan of its edge, where something thin and rigid has been sewn beneath the selvage.",
+    "readAloud": "Beside a narrow millrace, wooden hammers pound wet wool in open troughs while broadcloth hangs taut across low hooked frames."
   }
 ]
