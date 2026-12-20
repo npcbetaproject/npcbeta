@@ -1,5 +1,81 @@
 [
   {
+    "id": "della-hemwool",
+    "slug": "della-hemwool",
+    "name": "Della Hemwool",
+    "ancestry": "Gnome",
+    "role": "Refuge bedding keeper",
+    "group": "townsfolk",
+    "subtitle": "Six empty bunks",
+    "summary": "Della keeps the bunks dry at a wilderness refuge below the snowline. A bale meant for a stranded survey crew never reached her storeroom, and the crew is due before dark.",
+    "tableNote": "Keep counting clean bedrolls through introductions. Ask visitors how many bunks they need before asking their names. Say, “Give me a head count. Complaints go on the other slate.”",
+    "personality": "Initially indifferent and brisk, Della saves her attention for the task in front of her. She marks every repair in blue thread and quietly gives the driest bunks to the wettest arrivals.",
+    "motivations": "House the survey crew before the ridge closes and keep the shelter open to people without letters of passage.",
+    "adventureHook": "Della offers the party a dry bunk if they find the bale before the survey crew arrives. The packer’s slate shows that the mule came back with one side of its load gone, and a blue cord hangs from a bush beside the approach trail. Follow the thread to a rock overhang where a relief runner moved the fallen bale out of the snow. The runner has opened it to warm an injured companion. The party can bring both travelers to the refuge with the remaining blankets, or ask Della to lend canvas bed covers while they fetch the people first. She reduces the job to a new head count and puts the kettle on.",
+    "locationIds": [
+      "hunters-cabin",
+      "mountain-trail"
+    ],
+    "locationFit": [
+      "Snowline refuges",
+      "Mountain approach trails"
+    ],
+    "roleCategoryIds": [
+      "workers-services"
+    ],
+    "locationFitCategoryIds": [
+      "wilderness"
+    ],
+    "tags": [
+      "quest-giver"
+    ],
+    "imageAlt": "Mature brown-skinned gnome woman with short silver curls, a mulberry quilted vest and a cream shirt, folding a blue-stitched wool blanket inside a timber mountain refuge.",
+    "portraitKey": "della-hemwool",
+    "portraitFit": "contain",
+    "image": "images/characters/della-hemwool.webp",
+    "tokenImage": "images/tokens/della-hemwool-token.webp",
+    "publishedAt": "2026-12-19T22:00:01-05:00"
+  },
+  {
+    "id": "tavren-sootreed",
+    "slug": "tavren-sootreed",
+    "name": "Tavren Sootreed",
+    "ancestry": "Elf",
+    "role": "Outpost stove sweep",
+    "group": "townsfolk",
+    "subtitle": "Calls from the wrong side of camp",
+    "summary": "Tavren clears soot from the stoves of remote logging and hunting posts. He quietly replaces each hearth ward with a charm that feeds a hollow log spirit the voice of the first person to call across the room.",
+    "tableNote": "Greet arrivals by the fire and offer to warm their gloves while you set out your brushes. Say, “Come in and tell me whose boots those are. I collect good stories while I work.”",
+    "personality": "Initially friendly and eager to help, Tavren learns camp names quickly and tells affectionate stories about old crews. He listens for people with distinctive voices and tries to befriend whoever has a key to the stove room.",
+    "motivations": "Tavren wants the spirit to return his sister’s voice, which it took when she answered its cry for help. He has agreed to feed it other voices in exchange and is already looking for the next occupied post.",
+    "adventureHook": "A mute watchkeeper writes that her own voice called for relief from the woods while she was tending the stove. Tavren’s new chimney charm is a fork of pale wood tied with red wool, and its twin sits in a hollow log beyond the nearest forest clearing. Keep the post together when it hears the next false call, persuade Tavren to name the log, or follow the tally of swept cabins in his work book. Taking the linked charms out of the hearths silences the false calls. Untying the voices’ red threads at the log lets their owners speak again, including Tavren’s sister. Tavren may try to leave with the log if he learns that the party intends to free everyone at once instead of honoring his bargain.",
+    "locationIds": [
+      "hunters-cabin",
+      "forest-clearing"
+    ],
+    "locationFit": [
+      "Logging and hunting outposts",
+      "Wilderness stove rooms",
+      "Clearings near isolated cabins"
+    ],
+    "roleCategoryIds": [
+      "workers-services",
+      "underworld"
+    ],
+    "locationFitCategoryIds": [
+      "wilderness"
+    ],
+    "tags": [
+      "antagonist"
+    ],
+    "imageAlt": "Mature copper-skinned elf man with a warm smile, pointed ears and dark hair tied low, wearing a rust scarf and soot-smudged charcoal work coat, carrying a bundled stove brush in a timber outpost.",
+    "portraitKey": "tavren-sootreed",
+    "portraitFit": "contain",
+    "image": "images/characters/tavren-sootreed.webp",
+    "tokenImage": "images/tokens/tavren-sootreed-token.webp",
+    "publishedAt": "2026-12-19T22:00:00-05:00"
+  },
+  {
     "id": "brena-chalkaxle",
     "slug": "brena-chalkaxle",
     "name": "Brena Chalkaxle",
