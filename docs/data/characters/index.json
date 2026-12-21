@@ -1,5 +1,82 @@
 [
   {
+    "id": "neris-tessell",
+    "name": "Neris Tessell",
+    "ancestry": "Human",
+    "role": "Mosaic conservator",
+    "group": "townsfolk",
+    "subtitle": "The missing blue tile",
+    "summary": "Neris restores mosaics in a ruined underground archive. She greets visitors with an offer of tea and a question about the missing blue tile that marks safe passage through the flooded hall.",
+    "tableNote": "Make room on the bench and offer a cup before asking for help. Point out one small detail the visitor would have missed. Say, “Come warm your hands. Now look at this fish. See where its eye ought to be?”",
+    "personality": "Friendly and curious, Neris delights in showing strangers how the old tile setters worked. She reads the tile setters’ jokes in the borders aloud and keeps every broken piece in a separate cloth pouch.",
+    "motivations": "Recover the missing piece and record the route before the next high water buries the mosaic under silt.",
+    "adventureHook": "A fish mosaic hides a plan of the raised stones under the flooded hall. Its missing eye marks where the path turns. Neris traces the tile’s fresh pry marks with a brush and points the party to a dealer sorting salvage in the old guardroom. The dealer will hand it over for proof it belongs to the mosaic. The party can fetch Neris’s charcoal rubbing or find the matching chip still set in the floor, then use the restored plan to guide an expedition across.",
+    "locationIds": [
+      "ruined-archive",
+      "guardroom"
+    ],
+    "locationFit": [
+      "Ruined underground archives",
+      "Excavation staging rooms"
+    ],
+    "roleCategoryIds": [
+      "merchants-crafters"
+    ],
+    "tags": [
+      "ally",
+      "quest-giver"
+    ],
+    "imageAlt": "Smiling brown-skinned human conservator with a white forelock, teal sleeves and an ochre apron, holding a blue tile in a ruined stone archive.",
+    "publishedAt": "2026-12-20T22:00:01-05:00",
+    "portraitFit": "contain",
+    "locationFitCategoryIds": [
+      "dungeons-ruins"
+    ],
+    "slug": "neris-tessell",
+    "portraitKey": "neris-tessell",
+    "image": "images/characters/neris-tessell.webp",
+    "tokenImage": "images/tokens/neris-tessell-token.webp"
+  },
+  {
+    "id": "vesk-alderstrap",
+    "name": "Vesk Alderstrap",
+    "ancestry": "Goblin",
+    "role": "Ruin litter bearer",
+    "group": "townsfolk",
+    "subtitle": "The second set of tracks",
+    "summary": "Vesk carries injured explorers out of ancient burial ruins for a flat fee, discussing each job with the same weary detachment. He hides his true business beneath the litter’s gray coverlet.",
+    "tableNote": "Keep folding the coverlet as visitors speak. Ask for the patient’s weight and the pickup room in the tone of someone checking a receipt. Say, “Half now. If the patient can walk, the price stays the same.”",
+    "personality": "Indifferent and meticulous, Vesk treats thanks and threats as delays between jobs. He checks both handles before a lift and collects his fee even from crews he intends to betray.",
+    "motivations": "Buy safe passage through the crypt’s sealed lower halls from its dead funeral procession. Each living traveler surrendered earns him one escorted crossing, which he uses to strip the sealed graves of their silver.",
+    "adventureHook": "An explorer’s companion hires the party when Vesk fails to bring their injured friend to the agreed exit. Twin scrape marks on a broken stair lead from the burial vault toward the crypt, where the procession comes for the patient at the next bell. The party can intervene before the handoff or bargain with Vesk using the procession’s tally tablet. It names a second traveler still held below and identifies the niche where he hides his silver.",
+    "locationIds": [
+      "burial-vault",
+      "crypt"
+    ],
+    "locationFit": [
+      "Ancient burial vaults",
+      "Dungeon crypts"
+    ],
+    "roleCategoryIds": [
+      "workers-services",
+      "underworld"
+    ],
+    "tags": [
+      "antagonist",
+      "mysterious"
+    ],
+    "imageAlt": "Olive-gray goblin litter bearer with long pointed ears, rust-colored canvas straps and a charcoal jerkin, holding a litter handle in a dim crypt.",
+    "publishedAt": "2026-12-20T22:00:00-05:00",
+    "portraitFit": "contain",
+    "locationFitCategoryIds": [
+      "dungeons-ruins"
+    ],
+    "slug": "vesk-alderstrap",
+    "portraitKey": "vesk-alderstrap",
+    "image": "images/characters/vesk-alderstrap.webp",
+    "tokenImage": "images/tokens/vesk-alderstrap-token.webp"
+  },
+  {
     "id": "della-hemwool",
     "slug": "della-hemwool",
     "name": "Della Hemwool",
