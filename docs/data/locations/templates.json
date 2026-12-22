@@ -1835,5 +1835,22 @@
     "flavour": "The press beam groans against its pegs while rain ticks from the mossy eaves. Crushed walnut, damp fibre and fresh oil lend the workshop a rich, earthy scent.",
     "discovery": "One sealed storage jar gives a dull metallic knock when shifted, though its waxed stopper and oil-stained exterior appear undisturbed.",
     "readAloud": "Beneath an open timber roof, a towering screw press squeezes woven mats as a ribbon of golden oil runs into earthenware jars beside a stone crushing trough."
+  },
+  {
+    "id": "paper-mill",
+    "name": "Paper Mill",
+    "description": "A water-powered workshop where linen rags are beaten into pulp, formed into sheets, pressed and dried as handmade paper.",
+    "settings": [
+      "village",
+      "town",
+      "city"
+    ],
+    "condition": "maintained",
+    "image": "images/locations/paper-mill-location.webp",
+    "imageAlt": "Painterly fantasy paper mill beside a narrow river with a wooden waterwheel, pulp-stamping trough, steaming vat, mould-and-deckle frames, screw press, baskets of linen rags and rows of cream paper drying beneath an open timber roof after rain.",
+    "publishedAt": "2026-12-22T09:10:19-05:00",
+    "flavour": "The wheel turns with a steady splash as heavy beaters thud against the pulp trough. The damp air smells of soaked linen, warm fibre and clean river water.",
+    "discovery": "One sheet on the drying line bears a watermark visible against the light, matching a seal carved into none of the mill’s moulds.",
+    "readAloud": "A broad waterwheel drives wooden stampers beside steaming pulp vats, while fresh cream-coloured sheets hang from lines beneath an open timber roof."
   }
 ]
