@@ -1852,5 +1852,21 @@
     "flavour": "The wheel turns with a steady splash as heavy beaters thud against the pulp trough. The damp air smells of soaked linen, warm fibre and clean river water.",
     "discovery": "One sheet on the drying line bears a watermark visible against the light, matching a seal carved into none of the mill’s moulds.",
     "readAloud": "A broad waterwheel drives wooden stampers beside steaming pulp vats, while fresh cream-coloured sheets hang from lines beneath an open timber roof."
+  },
+  {
+    "id": "cheesemakers-dairy",
+    "name": "Cheesemaker’s Dairy",
+    "description": "A cool stone workshop where fresh milk is heated, curdled, drained, pressed and aged into wheels of cheese.",
+    "settings": [
+      "village",
+      "town"
+    ],
+    "condition": "maintained",
+    "image": "images/locations/cheesemakers-dairy-location.webp",
+    "imageAlt": "Painterly fantasy cheesemaker’s dairy with a steaming copper curd vat, cloth-lined draining table, twin wooden screw presses, brine tub, milk churns, salt crock, herb-wrapped cheeses and shelves of aging wheels after rain.",
+    "publishedAt": "2026-12-23T09:16:43-05:00",
+    "flavour": "Whey drips into waiting buckets while the press screws give slow wooden creaks. Warm milk, salt and damp stone mingle with the sharper scent of aging rinds.",
+    "discovery": "One waxed wheel sounds hollow when tapped, and its rind has been resealed around a narrow cut.",
+    "readAloud": "A broad copper vat steams beside cloth-lined draining tables, wooden screw presses and shelves stacked with pale and golden cheese wheels."
   }
 ]
