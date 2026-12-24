@@ -1,5 +1,85 @@
 [
   {
+    "id": "tovin-brasswake",
+    "name": "Tovin Brasswake",
+    "ancestry": "Human",
+    "role": "Temple timepiece winder",
+    "subtitle": "A pause before supper",
+    "summary": "Tovin winds the temple’s meal-bell clock and answers visitors while checking the next hour’s mark. A storm has shifted a rook’s nest onto its winding drum, stopping the bell that calls guests in from the courtyard.",
+    "tableNote": "Finish checking the hour before looking up. Hand a visitor the spare crank as though they already know why they are there. Say, “Hold that level. Questions when the drum is clear.”",
+    "personality": "Indifferent and deliberate, Tovin speaks in short instructions and dislikes guessing. He keeps a cup of water beside the loft window for the rooks and counts their return each evening.",
+    "motivations": "Get the meal bell working before dusk and keep the rooks’ sheltered roost intact through the cold weather.",
+    "adventureHook": "Tovin offers to pay the party to reach the nest through the outer loft hatch while he keeps the clock still. A broken ledge has let the nest slide, and two rooks keep returning to it. The party can move it to a sheltered shelf nearby or secure the ledge before Tovin clears the drum. A steward needs someone to ring a handbell in the courtyard meanwhile, giving guests time to reach supper even if the repair runs late.",
+    "locationIds": [
+      "chapel",
+      "courtyard"
+    ],
+    "locationFit": [
+      "Temple clock lofts",
+      "Temple courtyards"
+    ],
+    "roleCategoryIds": [
+      "workers-services"
+    ],
+    "tags": [
+      "ally",
+      "quest-giver"
+    ],
+    "imageAlt": "Dark-skinned human timepiece winder with short silver-flecked curls, a neat beard and an umber work coat holding a winding crank in a temple loft.",
+    "publishedAt": "2026-12-23T22:00:01-05:00",
+    "slug": "tovin-brasswake",
+    "group": "townsfolk",
+    "portraitKey": "tovin-brasswake",
+    "portraitFit": "contain",
+    "locationFitCategoryIds": [
+      "settlements"
+    ],
+    "image": "images/characters/tovin-brasswake.webp",
+    "tokenImage": "images/tokens/tovin-brasswake-token.webp"
+  },
+  {
+    "id": "mirra-softledger",
+    "name": "Mirra Softledger",
+    "ancestry": "Gnome",
+    "role": "Sanctuary bed allocator",
+    "subtitle": "The mark on the sheet",
+    "summary": "Mirra assigns beds in a temple sanctuary, welcoming new guests with clean sheets and questions about their journey. She secretly sells their bed assignments to the pursuers they came there to escape.",
+    "tableNote": "Offer the visitor a warm seat and remember a detail from their first answer. Say, “You can rest here. Tell me which door you came by, and I’ll find you a quiet bed.”",
+    "personality": "Friendly and attentive, Mirra is eager to make herself useful and has a cheerful greeting ready for each arrival. She treats the private information she gathers as something she is entitled to sell.",
+    "motivations": "Save enough coin to lease her own lodging house. She thinks years of unpaid favors at the sanctuary justify a private income, even when it places guests in danger.",
+    "adventureHook": "A guest asks the party why a stranger in the courtyard knew the number of a bed assigned only that morning. Mirra marks the bed numbers on laundry slips and sends a second copy to a buyer at the roadside shrine beyond the temple gate. The next delivery leaves with the evening linen cart. The party can intercept the duplicate slips, follow the buyer or ask the sanctuary steward to compare them with the assignment book. Mirra’s cordial helper believes the slips concern missing bedding and can identify the handoff. Moving threatened guests with their consent and recovering the sold records can protect them while the party gathers evidence against her.",
+    "locationIds": [
+      "chapel",
+      "wayside-shrine",
+      "courtyard"
+    ],
+    "locationFit": [
+      "Temple sanctuary dormitories",
+      "Roadside shrine meeting places",
+      "Temple laundry courtyards"
+    ],
+    "roleCategoryIds": [
+      "hospitality-entertainment",
+      "workers-services",
+      "underworld"
+    ],
+    "tags": [
+      "antagonist",
+      "mysterious"
+    ],
+    "imageAlt": "Smiling tan-skinned gnome sanctuary attendant with a black bob and white streak, plum dress and teal shawl holding folded linen in a modest temple dormitory.",
+    "publishedAt": "2026-12-23T22:00:00-05:00",
+    "slug": "mirra-softledger",
+    "group": "townsfolk",
+    "portraitKey": "mirra-softledger",
+    "portraitFit": "contain",
+    "locationFitCategoryIds": [
+      "settlements"
+    ],
+    "image": "images/characters/mirra-softledger.webp",
+    "tokenImage": "images/tokens/mirra-softledger-token.webp"
+  },
+  {
     "id": "pella-reedlatch",
     "name": "Pella Reedlatch",
     "ancestry": "Gnome",
