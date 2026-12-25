@@ -1,5 +1,83 @@
 [
   {
+    "id": "borra-frostpail",
+    "name": "Borra Frostpail",
+    "ancestry": "Ogre",
+    "role": "Estate icehouse keeper",
+    "subtitle": "Mind the door",
+    "summary": "Borra keeps a noble estate’s ice vault and greets visitors with cheerful instructions about where to stand. The ogre has barred its damaged door, leaving the banquet staff demanding ice from the other side of her broad shoulders.",
+    "tableNote": "Welcome arrivals as extra hands and explain the fault with your free hand. Say, “Lovely, you’re tall enough for the brace. Stand there. No, the dry bit. I’d hate to dig you out with the fish.”",
+    "personality": "Friendly and talkative, Borra enjoys explaining how straw keeps the ice through summer. She takes complaints about the delay as invitations to explain the same thing more carefully.",
+    "motivations": "Keep the staff out of the failing vault and save enough ice for the household’s food stores before the reception empties them.",
+    "adventureHook": "A broken door lintel has shifted the vault roof, and Borra refuses to let anyone fetch ice until it is braced. She asks the party to find the estate carpenter or help move the food to a cool storeroom. A steward can also authorize use of the kitchen’s reserve ice, if persuaded that the reception can spare it. Borra will swing her wooden mallet across the doorway if armed guests try to force entry, but lowers it as soon as they agree to wait or help. Showing her a sound repair earns access and an enthusiastic tour.",
+    "locationIds": [
+      "storeroom",
+      "courtyard"
+    ],
+    "locationFit": [
+      "Noble estate ice vaults",
+      "Estate service courtyards"
+    ],
+    "roleCategoryIds": [
+      "workers-services"
+    ],
+    "tags": [
+      "quest-giver"
+    ],
+    "imageAlt": "Broad-shouldered ogre woman with a low dark braid, small tusks and a teal work coat holding an ice mallet beside a cold stone estate vault.",
+    "publishedAt": "2026-12-24T22:00:01-05:00",
+    "slug": "borra-frostpail",
+    "group": "townsfolk",
+    "portraitKey": "borra-frostpail",
+    "portraitFit": "contain",
+    "locationFitCategoryIds": [
+      "castles-estates"
+    ],
+    "image": "images/characters/borra-frostpail.webp",
+    "tokenImage": "images/tokens/borra-frostpail-token.webp"
+  },
+  {
+    "id": "hesk-bristleweft",
+    "name": "Hesk Bristleweft",
+    "ancestry": "Redcap",
+    "role": "Court carpet fitter",
+    "subtitle": "One continuous border",
+    "summary": "Hesk fits carpet runners for a royal court reception, answering visitors with prices and measurements. The redcap’s connected borders will let the Wild Hunt enter the hall and carry away the guests he has promised it.",
+    "tableNote": "Keep measuring while visitors speak and weigh every interruption as lost work. Say, “Lift your heel. That edge must meet the next one. You may object to the colour after I’m paid.”",
+    "personality": "Indifferent and exact, Hesk is patient about a crooked seam and bored by a frightened courtier. He speaks of the reception’s guests as though they are another consignment to deliver.",
+    "motivations": "Win a permanent weaving monopoly from a noble patron who wants three rivals removed. Hesk resents years of being treated as disposable help and intends to make the whole court depend on his contracts, whatever happens to the people taken by the Hunt.",
+    "adventureHook": "A stitcher asks the party why Hesk’s border pattern matches the hunting trail carved on an old gate stone. His sponsor has paid for runners through the service passage to the great hall, and a supply cart will bring the last length before the reception. When the Hunt’s horn sounds, an unbroken border from gate to hall gives its riders a road inside. Lifting a strip so the patterned edges cannot touch closes that road. Hesk has stitched three guests’ emblems into the hall runner to mark them for capture. The party can stop the cart, break the route, warn those guests or recover the sponsor’s signed order from Hesk’s tool chest. His hired stitchers believe they are laying ordinary carpets and may help clear the path when shown the gate carving. Hesk will offer a different route or different victims to preserve his fee. If cornered, he uses his iron-shod boots and shears to defend the connected runner.",
+    "locationIds": [
+      "gatehouse",
+      "servants-passage",
+      "great-hall"
+    ],
+    "locationFit": [
+      "Royal court reception halls",
+      "Estate service passages",
+      "Court gatehouses"
+    ],
+    "roleCategoryIds": [
+      "merchants-crafters",
+      "underworld"
+    ],
+    "tags": [
+      "antagonist",
+      "merchant"
+    ],
+    "imageAlt": "Lean elderly redcap fey with pointed ears, white sideburns and a dark red wool cap carrying a navy carpet runner in a noble household’s service passage.",
+    "publishedAt": "2026-12-24T22:00:00-05:00",
+    "slug": "hesk-bristleweft",
+    "group": "townsfolk",
+    "portraitKey": "hesk-bristleweft",
+    "portraitFit": "contain",
+    "locationFitCategoryIds": [
+      "castles-estates"
+    ],
+    "image": "images/characters/hesk-bristleweft.webp",
+    "tokenImage": "images/tokens/hesk-bristleweft-token.webp"
+  },
+  {
     "id": "tovin-brasswake",
     "name": "Tovin Brasswake",
     "ancestry": "Human",
