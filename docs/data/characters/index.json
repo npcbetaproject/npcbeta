@@ -1,5 +1,81 @@
 [
   {
+    "id": "haddik-bridlethorn",
+    "name": "Haddik Bridlethorn",
+    "ancestry": "Dwarf",
+    "role": "Mule drover",
+    "subtitle": "The pay chest on the saddle",
+    "summary": "Haddik drives pack mules along a trade road and snaps at strangers who crowd his animals. His lead mule has slipped away with a caravan’s locked pay chest still fastened to its saddle.",
+    "tableNote": "Put yourself between a visitor and the nearest mule. Ask where their hands have been before accepting help. Say, “Back from the rope. You want a look, use your eyes. You want a job, find the one with the blue halter.”",
+    "personality": "Hostile and suspicious of easy offers, Haddik assumes strangers will scatter the team or expect a reward for trouble they caused. He calms noticeably when someone gives an animal room to turn.",
+    "motivations": "Recover the lead mule and the crew’s wages before the caravan master accuses his drovers of theft.",
+    "adventureHook": "Haddik offers a share of his fee if the party finds the mule before the caravan leaves. A blue wool snag on the camp’s thorn hedge points to a narrow trail past the wayside shrine. The mule has followed spilled oats to a broken feed cart and refuses to leave its loose harness mate. The party can bring both animals back together, fetch a spare lead or carry the locked chest to the caravan while Haddik collects them. The cart owner can confirm how they arrived and clear the drovers of blame.",
+    "locationIds": [
+      "roadside-campsite",
+      "wayside-shrine"
+    ],
+    "locationFit": [
+      "Trade-road caravan camps",
+      "Roadside shrine stopping places"
+    ],
+    "roleCategoryIds": [
+      "workers-services"
+    ],
+    "tags": [
+      "quest-giver"
+    ],
+    "imageAlt": "Scowling brown-skinned dwarf mule drover with a dark beard silvered at the chin, rust-red road coat and blue scarf holding a halter rope at a caravan camp.",
+    "publishedAt": "2026-12-25T22:00:01-05:00",
+    "slug": "haddik-bridlethorn",
+    "group": "townsfolk",
+    "portraitKey": "haddik-bridlethorn",
+    "portraitFit": "contain",
+    "locationFitCategoryIds": [
+      "roads-travel"
+    ],
+    "image": "images/characters/haddik-bridlethorn.webp",
+    "tokenImage": "images/tokens/haddik-bridlethorn-token.webp"
+  },
+  {
+    "id": "calva-reedpact",
+    "name": "Calva Reedpact",
+    "ancestry": "Human",
+    "role": "Caravan truce mediator",
+    "subtitle": "The names beneath the seal",
+    "summary": "Calva settles disputes between caravans at a trade-road waystation, treating each complaint as another clause to finish. She forges travelers’ names into enchanted guarantees that make them suffer for her clients’ broken truces.",
+    "tableNote": "Keep the folio open and ask for the disputed delivery date before acknowledging a complaint. Say, “The route, the date and two witnesses. Your feelings do not need a separate clause.”",
+    "personality": "Indifferent and brisk, Calva gives frightened people the same attention as a late delivery. She is meticulous about her own fee and treats the hidden cost of her guarantees as someone else’s account.",
+    "motivations": "Keep selling truces that cost her clients nothing to break. She values repeat business over the safety of the strangers whose names she takes from waystation arrival books.",
+    "adventureHook": "A traveler asks the party why a notice of a broken truce bears his name when he never witnessed it. Each breach leaves him breathless while Calva’s clients remain unharmed. Her seal binds the forged guarantor pages into a folio kept at the caravanserai, and another signing is due before the next convoy departs. The party can compare the page with the arrival book, find the clerk who copied the names or ask a client to produce their copy of the agreement. Breaking the seal on the guarantor folio ends the stolen guarantee. Calva offers to remove one name if allowed to keep the others, while the caravans can still negotiate an honest truce before leaving.",
+    "locationIds": [
+      "caravanserai",
+      "roadside-campsite"
+    ],
+    "locationFit": [
+      "Trade-road waystations",
+      "Caravan negotiation camps"
+    ],
+    "roleCategoryIds": [
+      "workers-services",
+      "underworld"
+    ],
+    "tags": [
+      "antagonist",
+      "mysterious"
+    ],
+    "imageAlt": "Olive-skinned human mediator with short salt-and-pepper curls, a sage mantle and plum robe holding a leather folio and bronze seal beneath a caravanserai awning.",
+    "publishedAt": "2026-12-25T22:00:00-05:00",
+    "slug": "calva-reedpact",
+    "group": "townsfolk",
+    "portraitKey": "calva-reedpact",
+    "portraitFit": "contain",
+    "locationFitCategoryIds": [
+      "roads-travel"
+    ],
+    "image": "images/characters/calva-reedpact.webp",
+    "tokenImage": "images/tokens/calva-reedpact-token.webp"
+  },
+  {
     "id": "borra-frostpail",
     "name": "Borra Frostpail",
     "ancestry": "Ogre",
