@@ -1898,5 +1898,20 @@
     "flavour": "The air smells faintly of struck matches. Heat creeps through the soles of your boots where the stone is bare.",
     "discovery": "When the steam thins, a line of flat stepping stones shows beneath the lowest pool, leading to a dry recess hidden behind its rim.",
     "readAloud": "Steam drifts across three blue-green pools that spill down pale stone terraces between snowy banks."
+  },
+  {
+    "id": "mushroom-cellar",
+    "name": "Mushroom Cellar",
+    "description": "A working cellar where growers raise edible mushrooms on damp logs and compost beds for local kitchens.",
+    "settings": [
+      "underground"
+    ],
+    "condition": "maintained",
+    "image": "images/locations/mushroom-cellar-location.webp",
+    "imageAlt": "Cream and chestnut mushrooms grow on birch logs in timber beds beneath a lantern-lit stone vault.",
+    "publishedAt": "2026-12-26T08:51:58-05:00",
+    "flavour": "Water ticks from the vault onto the aisle. The cool air smells of wet bark and freshly turned earth.",
+    "discovery": "One bed stays dry despite the dripping ceiling; beneath it, a loose flagstone lifts to reveal a narrow shaft with iron rungs.",
+    "readAloud": "A lantern lights rows of pale mushroom caps on birch logs and beds of dark soil beneath a low stone vault."
   }
 ]
