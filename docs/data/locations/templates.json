@@ -1913,5 +1913,21 @@
     "flavour": "Water ticks from the vault onto the aisle. The cool air smells of wet bark and freshly turned earth.",
     "discovery": "One bed stays dry despite the dripping ceiling; beneath it, a loose flagstone lifts to reveal a narrow shaft with iron rungs.",
     "readAloud": "A lantern lights rows of pale mushroom caps on birch logs and beds of dark soil beneath a low stone vault."
+  },
+  {
+    "id": "puppet-theatre",
+    "name": "Puppet Theatre",
+    "description": "A small permanent playhouse where puppeteers perform folk tales and local satires for a seated audience.",
+    "settings": [
+      "town",
+      "city"
+    ],
+    "condition": "maintained",
+    "image": "images/locations/puppet-theatre-location.webp",
+    "imageAlt": "String puppets hang before a painted woodland backdrop on a small red-curtained stage facing worn wooden benches.",
+    "publishedAt": "2026-12-27T08:40:28-05:00",
+    "flavour": "The floorboards answer each footfall with a hollow knock. Warm lamp oil and dusty cloth scent the air.",
+    "discovery": "One puppet’s string runs down through a brass eyelet in the stage floor; a gentle tug rings a bell behind the locked dressing-room door.",
+    "readAloud": "Rows of scuffed benches face a red-curtained stage where wooden marionettes hang against a painted forest."
   }
 ]
