@@ -1929,5 +1929,20 @@
     "flavour": "The floorboards answer each footfall with a hollow knock. Warm lamp oil and dusty cloth scent the air.",
     "discovery": "One puppet’s string runs down through a brass eyelet in the stage floor; a gentle tug rings a bell behind the locked dressing-room door.",
     "readAloud": "Rows of scuffed benches face a red-curtained stage where wooden marionettes hang against a painted forest."
+  },
+  {
+    "id": "whistling-rocks",
+    "name": "Whistling Rocks",
+    "description": "A weathered sandstone outcrop where wind whistles through narrow gaps, giving travellers a landmark they can hear in poor visibility.",
+    "settings": [
+      "wilderness"
+    ],
+    "condition": null,
+    "image": "images/locations/whistling-rocks-location.webp",
+    "imageAlt": "Slanted sandstone slabs with narrow openings rise above rust-red heather and wind-bent grass.",
+    "publishedAt": "2026-12-28T09:10:40-05:00",
+    "flavour": "A thin whistle rises and falls with each gust. Heather rasps against your boots, and the air smells of rain.",
+    "discovery": "On the sheltered side, a fringe of grass hides three cut footholds descending into a dry hollow between the slabs.",
+    "readAloud": "Tilted ribs of pale sandstone jut from the heather, with slits of daylight between the slabs."
   }
 ]
