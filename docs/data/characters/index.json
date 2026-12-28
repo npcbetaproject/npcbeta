@@ -1,5 +1,83 @@
 [
   {
+    "id": "berren-wingcount",
+    "name": "Berren Wingcount",
+    "ancestry": "Halfling",
+    "role": "Ruin bat census keeper",
+    "subtitle": "Follow the fresh air",
+    "summary": "Berren counts bat colonies in ancient dungeon ruins and greets explorers with cheerful questions about where they saw fresh droppings. A roost has shifted away from its usual shaft, and he hears someone calling beyond the fallen stone below it.",
+    "tableNote": "Offer a spare tally stick and speak softly as though sharing an interesting discovery. Say, “Lovely to see another face. Did you feel that draft? There’s someone on the other side, and I could use a pair of steady hands.”",
+    "personality": "Friendly and eager to explain his work, Berren remembers people by the first useful observation they share. He lowers his voice around roosts and happily gives careful visitors directions through the ruins.",
+    "motivations": "Keep the bat colonies undisturbed while recording which shafts still carry fresh air, and bring the trapped explorer out before the underground work crew leaves.",
+    "adventureHook": "Berren asks the party to follow a cool draft into an ancient store chamber. A surveying apprentice has crawled behind a fallen slab to retrieve her measuring cord and cannot squeeze back out. Dust from the fall has driven the bats into a neighboring passage. The party can pass the apprentice water through the gap, fetch the work crew’s lifting tackle or open a narrow service hatch from the far side. Berren can guide them through that route without crossing the roost. He offers his ventilation notes and help carrying the apprentice’s equipment once she is free.",
+    "locationIds": [
+      "forgotten-storeroom",
+      "ruined-archive"
+    ],
+    "locationFit": [
+      "Ancient dungeon ventilation shafts",
+      "Subterranean ruin store chambers"
+    ],
+    "roleCategoryIds": [
+      "scholars-magic",
+      "workers-services"
+    ],
+    "tags": [
+      "ally",
+      "quest-giver"
+    ],
+    "imageAlt": "Smiling chestnut-haired halfling bat census keeper in a moss-green waistcoat, cream tunic and blue neckerchief holding tally sticks and a closed wax tablet beneath an ancient stone arch.",
+    "slug": "berren-wingcount",
+    "group": "townsfolk",
+    "portraitKey": "berren-wingcount",
+    "portraitFit": "contain",
+    "locationFitCategoryIds": [
+      "dungeons-ruins"
+    ],
+    "image": "images/characters/berren-wingcount.webp",
+    "tokenImage": "images/tokens/berren-wingcount-token.webp",
+    "publishedAt": "2026-12-27T22:00:01-05:00"
+  },
+  {
+    "id": "ulric-cagehollow",
+    "name": "Ulric Cagehollow",
+    "ancestry": "Human",
+    "role": "Ruin specimen catcher",
+    "subtitle": "The bait behind the screen",
+    "summary": "Ulric catches unusual creatures in ancient dungeon ruins and snarls at anyone approaching his transport cages. He abducts explorers and uses them as live bait for specimens he sells to private collectors.",
+    "tableNote": "Block the passage with one shoulder, keep a hand on the cage hook and demand a visitor’s business. Say, “Step away from my tackle. If you haven’t brought a purchase order, you’ve no reason to be here.”",
+    "personality": "Hostile and territorial, Ulric treats unfamiliar explorers as thieves or rival catchers. He insists that he is a skilled professional, then dismisses his captives’ fear as noise that might spoil a catch.",
+    "motivations": "Deliver a rare cave predator before his collector withdraws the advance. He values his reputation for bringing back living specimens above the lives of the people he uses to lure them.",
+    "adventureHook": "A missing courier’s whistle sounds behind a hide screen in the ruined prison wing. Ulric has locked the courier in a bait cage beside a predator’s passage; the cage runs on a rope winch back to his loading alcove. The party can distract Ulric while someone works the winch, force him to retrieve the cage or reach the courier through the old service passage. A collector’s order among his tackle names earlier missing explorers as bait expenses. Ulric offers the party a share of the sale to walk away, but the collector’s porter will help expose him if shown that order.",
+    "locationIds": [
+      "dungeon-prison-cells",
+      "forgotten-storeroom"
+    ],
+    "locationFit": [
+      "Ancient dungeon prison wings",
+      "Ruin specimen loading chambers"
+    ],
+    "roleCategoryIds": [
+      "workers-services",
+      "underworld"
+    ],
+    "tags": [
+      "antagonist",
+      "merchant"
+    ],
+    "imageAlt": "Scowling dark-brown-skinned human specimen catcher with a shaved scalp, short beard, rust scarf and slate coat holding a cage hook and coiled rope in an ancient dungeon loading chamber.",
+    "slug": "ulric-cagehollow",
+    "group": "townsfolk",
+    "portraitKey": "ulric-cagehollow",
+    "portraitFit": "contain",
+    "locationFitCategoryIds": [
+      "dungeons-ruins"
+    ],
+    "image": "images/characters/ulric-cagehollow.webp",
+    "tokenImage": "images/tokens/ulric-cagehollow-token.webp",
+    "publishedAt": "2026-12-27T22:00:00-05:00"
+  },
+  {
     "id": "mavla-runnerset",
     "name": "Mavla Runnerset",
     "ancestry": "Dwarf",
