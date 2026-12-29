@@ -1,5 +1,83 @@
 [
   {
+    "id": "brunna-feltbar",
+    "name": "Brunna Feltbar",
+    "ancestry": "Dwarf",
+    "role": "Taproom draught screen fitter",
+    "subtitle": "The hatch behind the screen",
+    "summary": "Brunna fits felt-lined draught screens in a roadside inn’s taproom, discussing measurements while she works. A shifted screen frame has jammed the delivery hatch just as the supper cart arrives.",
+    "tableNote": "Keep checking the hinge spacing while visitors speak and answer only the practical part of a question. Say, “Hold that edge level. If you’ve come about the hatch, I need the casks moved before I can lift the frame.”",
+    "personality": "Indifferent and absorbed in her work, Brunna treats complaints as measurements she has not been given yet. She is patient with willing helpers and expects everyone to keep their fingers clear of the hinges.",
+    "motivations": "Finish the fitting, earn her agreed fee and leave the inn’s winter guests warm without making every delivery a struggle.",
+    "adventureHook": "Brunna asks the party to help free the hatch before rain soaks the supper supplies outside. Two newly delivered casks have pushed the screen’s loose support foot across the hatch track. The party can help roll the casks to the cellar, persuade the diners in the sheltered booth to move while the screen is folded or bring the supplies through the kitchen until a porter returns. Brunna can brace the frame safely, but cannot hold it and move the casks herself. She offers a repair to the party’s travel gear in return.",
+    "locationIds": [
+      "inn",
+      "tavern"
+    ],
+    "locationFit": [
+      "Roadside inn taprooms",
+      "Tavern delivery entrances"
+    ],
+    "roleCategoryIds": [
+      "merchants-crafters"
+    ],
+    "tags": [
+      "merchant",
+      "quest-giver"
+    ],
+    "imageAlt": "Older pale-skinned dwarf screen fitter with a silver braid, linen headband and round spectacles, wearing a slate apron over an orange work shirt and holding rolled felt and a brass hinge in a modest taproom.",
+    "slug": "brunna-feltbar",
+    "group": "townsfolk",
+    "portraitKey": "brunna-feltbar",
+    "portraitFit": "contain",
+    "locationFitCategoryIds": [
+      "settlements"
+    ],
+    "image": "images/characters/brunna-feltbar.webp",
+    "tokenImage": "images/tokens/brunna-feltbar-token.webp",
+    "publishedAt": "2026-12-28T22:00:01-05:00"
+  },
+  {
+    "id": "cessra-dicebind",
+    "name": "Cessra Dicebind",
+    "ancestry": "Gnome",
+    "role": "Taproom dice cup maker",
+    "subtitle": "A little luck on the house",
+    "summary": "Cessra sells carved dice cups through riverward taprooms, greeting strangers with a cheerful demonstration. Her enchanted silver linings steal winners’ good fortune, which she uses to entrap a councilor and secure gaming licenses for her syndicate.",
+    "tableNote": "Offer a visitor a beautifully balanced cup, remember their name and laugh warmly at a modest joke. Say, “Try the weight of that one. A fair cup should give everyone a chance, shouldn’t it?”",
+    "personality": "Friendly and attentive, Cessra makes each customer feel like an invited guest. She praises honest play while quietly treating other people’s luck as stock she is entitled to use.",
+    "motivations": "Win control of the riverward gaming licenses so her family can never again be ruined by the licensed cheats who took their workshop. Three cup sellers place her wares in busy taverns; she spends the stolen luck on staged games that have left a councilor owing her syndicate more than he can repay.",
+    "adventureHook": "A carpenter who wins with one of Cessra’s cups begins suffering uncanny mishaps and asks the party to inspect it before tonight’s councilor’s game. Its removable silver lining holds the stolen luck; lifting the lining out of the cup releases it to the people it came from. The party can compare cups at neighboring taverns, follow a seller to Cessra’s stockroom or warn the councilor before she calls in his debt. Her apprentice believes the luck is only borrowed and will help if shown the carpenter’s plight. Cessra offers to cancel the councilor’s debt if allowed to keep her cups in circulation. Her scheme depends on a reputation for fair play: a public demonstration of the linings could turn her sellers and tavern hosts against her.",
+    "locationIds": [
+      "tavern",
+      "inn"
+    ],
+    "locationFit": [
+      "Riverward gaming taprooms",
+      "Inn common-room game tables"
+    ],
+    "roleCategoryIds": [
+      "merchants-crafters",
+      "scholars-magic",
+      "underworld"
+    ],
+    "tags": [
+      "merchant",
+      "antagonist"
+    ],
+    "imageAlt": "Smiling dark-brown-skinned gnome dice cup maker with springy black curls, a teal coat and plum neck ribbon holding a carved wooden cup beneath warm taproom lamplight.",
+    "slug": "cessra-dicebind",
+    "group": "townsfolk",
+    "portraitKey": "cessra-dicebind",
+    "portraitFit": "contain",
+    "locationFitCategoryIds": [
+      "settlements"
+    ],
+    "image": "images/characters/cessra-dicebind.webp",
+    "tokenImage": "images/tokens/cessra-dicebind-token.webp",
+    "publishedAt": "2026-12-28T22:00:00-05:00"
+  },
+  {
     "id": "berren-wingcount",
     "name": "Berren Wingcount",
     "ancestry": "Halfling",
