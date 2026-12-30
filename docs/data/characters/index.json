@@ -1,5 +1,82 @@
 [
   {
+    "id": "darnel-cratemark",
+    "name": "Darnel Cratemark",
+    "ancestry": "Dwarf",
+    "role": "Market crate brander",
+    "subtitle": "Two marks on the same lid",
+    "summary": "Darnel brands ownership marks onto reusable crates at an open-air freight market and distrusts anyone reaching across his bench. A carrier is about to collect relief supplies under an old mark that should have been struck out.",
+    "tableNote": "Set the branding tool down before turning to a visitor, then demand to see the packing list. Say, “Hands off that lid. If you want me to change a mark, show me who owns what’s inside.”",
+    "personality": "Hostile and suspicious, Darnel assumes a disputed crate is an attempt to make him responsible for someone else’s theft. Clear evidence earns his attention, and he is careful with goods entrusted to him.",
+    "motivations": "Get the relief flour to its intended recipients without letting a hurried carrier or careless buyer turn his workshop into a place for laundering stolen cargo.",
+    "adventureHook": "Darnel asks the party to hold the departing carrier while the crate marks are checked. The relief shipment uses old merchant crates, and one lid still bears the earlier owner’s symbol beneath fresh cord. The carrier’s collection list names that merchant, while the relief clerk’s list gives the same crate weight and contents. The party can bring both clerks together, compare the sacks with the packing tally or persuade the carrier to wait while the intended recipients send a witness. Darnel will correct the mark once ownership is clear and offers to mark the party’s baggage without charge.",
+    "locationIds": [
+      "market-square",
+      "weigh-house"
+    ],
+    "locationFit": [
+      "Open-air freight markets",
+      "Market loading squares"
+    ],
+    "roleCategoryIds": [
+      "merchants-crafters"
+    ],
+    "tags": [
+      "merchant",
+      "quest-giver"
+    ],
+    "imageAlt": "Stocky dwarf crate brander with an iron-grey cropped haircut, russet sideburns and shaved chin, wearing a green wool shirt and ochre leather apron while holding a wooden-handled branding tool at an outdoor market bench.",
+    "slug": "darnel-cratemark",
+    "group": "townsfolk",
+    "portraitKey": "darnel-cratemark",
+    "portraitFit": "contain",
+    "locationFitCategoryIds": [
+      "settlements"
+    ],
+    "image": "images/characters/darnel-cratemark.webp",
+    "tokenImage": "images/tokens/darnel-cratemark-token.webp",
+    "publishedAt": "2026-12-29T22:00:01-05:00"
+  },
+  {
+    "id": "orrven-galeledger",
+    "name": "Orrven Galeledger",
+    "ancestry": "Elf",
+    "role": "Market weather reader",
+    "subtitle": "The storm on his board",
+    "summary": "Orrven sells weather readings from an open-air grain market, snapping at anyone who questions his warnings. He posts false storm forecasts to divert a grain-tax convoy toward hired ambushers and destroy the reeve’s authority.",
+    "tableNote": "Point impatiently at the wind streamer and demand that visitors finish their question before you answer. Say, “I have roofs watching the whole horizon. Bring me an observation, not a feeling about the sky.”",
+    "personality": "Hostile and proud of his expertise, Orrven treats disagreement as an insult to years of careful observation. He keeps accurate private notes even while sending the market false warnings, and cannot resist correcting a bad explanation of the weather.",
+    "motivations": "Force the grain reeve out of office after winter seizures emptied his family’s stores. Market fees pay two outriders and a small band of ambushers; his roof watchers and trusted noticeboard make the false warnings convincing. He claims to protect working families while gambling with the lives of ordinary convoy drivers.",
+    "adventureHook": "A carter asks why Orrven’s storm board contradicts the clear-weather reading she bought that morning. The new warning sends tomorrow’s tax convoy off the stone road toward a wooded ford. The party can compare the two readings, question a roof watcher or follow an outrider carrying the ambush instructions. Orrven’s dated observation book records fair weather and exposes the lie. His watchers believe they are helping travelers and will withdraw their support if shown the plan. The party can warn the drivers, intercept the outriders or confront Orrven before departure. He may call off the ambush if they secure a public hearing for the families whose grain was seized, but refuses to surrender the original seizure receipts he needs as evidence.",
+    "locationIds": [
+      "market-square",
+      "weigh-house"
+    ],
+    "locationFit": [
+      "Open-air grain markets",
+      "Market weather-reading stalls"
+    ],
+    "roleCategoryIds": [
+      "scholars-magic",
+      "underworld"
+    ],
+    "tags": [
+      "merchant",
+      "antagonist"
+    ],
+    "imageAlt": "Scowling olive-skinned elf weather reader with a long silver braid and complete pointed ears, wearing a storm-blue coat over a rust waistcoat and holding a small wooden wind streamer and brass weather dial in an open-air market.",
+    "slug": "orrven-galeledger",
+    "group": "townsfolk",
+    "portraitKey": "orrven-galeledger",
+    "portraitFit": "contain",
+    "locationFitCategoryIds": [
+      "settlements"
+    ],
+    "image": "images/characters/orrven-galeledger.webp",
+    "tokenImage": "images/tokens/orrven-galeledger-token.webp",
+    "publishedAt": "2026-12-29T22:00:00-05:00"
+  },
+  {
     "id": "brunna-feltbar",
     "name": "Brunna Feltbar",
     "ancestry": "Dwarf",
