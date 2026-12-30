@@ -1944,5 +1944,20 @@
     "flavour": "A thin whistle rises and falls with each gust. Heather rasps against your boots, and the air smells of rain.",
     "discovery": "On the sheltered side, a fringe of grass hides three cut footholds descending into a dry hollow between the slabs.",
     "readAloud": "Tilted ribs of pale sandstone jut from the heather, with slits of daylight between the slabs."
+  },
+  {
+    "id": "fossil-bank",
+    "name": "Fossil Bank",
+    "description": "A creek bend where seasonal floods strip shale from the bank, exposing shell fossils on a low shelf accessible from a gravel bar.",
+    "settings": [
+      "wilderness"
+    ],
+    "condition": null,
+    "image": "images/locations/fossil-bank-location.webp",
+    "imageAlt": "Shell impressions mark a shelf of layered shale beside a shallow creek and a low, grassy bank.",
+    "publishedAt": "2026-12-29T08:51:51-05:00",
+    "flavour": "Loose shale clicks underfoot. The creek carries the faint smell of wet leaves.",
+    "discovery": "Beside the fossil shells, a fresh webbed print as long as a forearm dents the silt. A trail of matching prints follows the creek upstream, away from the water.",
+    "readAloud": "At the bend in the creek, ribbed shells stand out on a slate-grey shelf below a fringe of grass roots."
   }
 ]
