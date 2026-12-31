@@ -1,5 +1,81 @@
 [
   {
+    "id": "pella-knotbrake",
+    "name": "Pella Knotbrake",
+    "ancestry": "Gnome",
+    "role": "Shrine bellrope splicer",
+    "subtitle": "Something pulls back",
+    "summary": "Pella repairs the bellropes in a roadside shrine and sharply orders visitors away from a frayed alarm line. Something inside the sealed bell chamber pulls against her test knots after sunset.",
+    "tableNote": "Keep one hand on the rope and challenge anyone who reaches for it. Say, “Leave that alone. A bell does not pull back, and I am not splicing another line until someone goes up there.”",
+    "personality": "Hostile and defensive about her work, Pella treats unsolicited help as interference and demands that visitors listen before touching anything. Once they take the danger seriously, she shares her tools and explains every knot with patient precision.",
+    "motivations": "Make the shrine alarm safe for the pilgrims who depend on it, and find out what is wearing through sound rope without allowing another person to climb an unsafe line.",
+    "adventureHook": "Pella asks the party to enter the bell chamber through its narrow maintenance stair while she watches the rope below. A nesting raven has tangled a length of stolen silver chain around the clapper; a loose shutter lets the wind tug the chain and grind the rope against a broken bracket. The chain bears a pilgrim’s family seal, and the raven has carried other small offerings into its nest. The party can secure the shutter, free the chain and return the offerings without hurting the birds. Pella can rig a safe lifting line, but insists someone brace the bracket before the bell is rung again. A grateful pilgrim offers lodging to whoever recovers the chain.",
+    "locationIds": [
+      "wayside-shrine"
+    ],
+    "locationFit": [
+      "Roadside shrines",
+      "Shrine bell chambers"
+    ],
+    "roleCategoryIds": [
+      "merchants-crafters"
+    ],
+    "locationFitCategoryIds": [
+      "roads-travel"
+    ],
+    "tags": [
+      "merchant",
+      "quest-giver"
+    ],
+    "imageAlt": "Frowning older gnome woman with brown skin, broad ears and a short white braid, wearing a plum work coat and ochre apron while holding a coiled bellrope and a wooden splicing fid inside a roadside shrine.",
+    "slug": "pella-knotbrake",
+    "group": "townsfolk",
+    "portraitKey": "pella-knotbrake",
+    "portraitFit": "contain",
+    "image": "images/characters/pella-knotbrake.webp",
+    "tokenImage": "images/tokens/pella-knotbrake-token.webp",
+    "publishedAt": "2026-12-30T22:00:01-05:00"
+  },
+  {
+    "id": "vaelis-pinwake",
+    "name": "Vaelis Pinwake",
+    "ancestry": "Elf",
+    "role": "Reliquary hinge fitter",
+    "subtitle": "Pins that slip free",
+    "summary": "Vaelis fits hinges to the reliquaries of a busy temple and warmly offers to mend visitors’ damaged clasps. He has replaced several fixed pins with removable ones so a hired crew can steal the offerings during a procession.",
+    "tableNote": "Welcome visitors with an easy smile, clear a place on the bench and ask about their journey. Say, “Come in, come in. That clasp has been troubling you for miles, hasn’t it? Let me put it right while you rest.”",
+    "personality": "Friendly and attentive, Vaelis remembers small discomforts and enjoys making himself useful. His helpful manner is sincere, but he treats the trust it earns as something he can spend when he needs access.",
+    "motivations": "Buy back his foreclosed workshop with the sale of stolen temple silver. He supplies a buyer and two hired thieves with removable pins and a route through the service corridor, telling himself the wealthy temple can spare its offerings.",
+    "adventureHook": "A temple attendant asks the party to examine a reliquary door that has begun to sag since Vaelis repaired it. Its hinge pin slides out under a firm pull, unlike the peened pins on untouched cases. Fresh brass filings on Vaelis’s bench match the altered hinges, and a wrapped set of spare pins waits beside a service-door key. The party can ask the attendant which cases were repaired, watch the corridor during the procession or trace the buyer through a collection note tucked into the pin wrapping. Confronted with evidence, Vaelis offers the buyer’s meeting place in exchange for a chance to repay the temple through honest work. His hired crew may still arrive unless the party warns the attendants or intercepts them.",
+    "locationIds": [
+      "chapel",
+      "servants-passage"
+    ],
+    "locationFit": [
+      "Temple workshops",
+      "Shrine reliquaries"
+    ],
+    "roleCategoryIds": [
+      "merchants-crafters",
+      "underworld"
+    ],
+    "locationFitCategoryIds": [
+      "settlements"
+    ],
+    "tags": [
+      "merchant",
+      "antagonist"
+    ],
+    "imageAlt": "Smiling copper-skinned elf man with complete pointed ears and close-cropped black curls, wearing a teal waistcoat over a cream shirt and holding a small brass hinge at a temple workbench.",
+    "slug": "vaelis-pinwake",
+    "group": "townsfolk",
+    "portraitKey": "vaelis-pinwake",
+    "portraitFit": "contain",
+    "image": "images/characters/vaelis-pinwake.webp",
+    "tokenImage": "images/tokens/vaelis-pinwake-token.webp",
+    "publishedAt": "2026-12-30T22:00:00-05:00"
+  },
+  {
     "id": "darnel-cratemark",
     "name": "Darnel Cratemark",
     "ancestry": "Dwarf",
