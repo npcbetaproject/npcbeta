@@ -1,5 +1,7 @@
 // High-resolution assets shared by cards, profiles and Session.
 window.NPC_PORTRAITS = Object.freeze({
+  "grellan-polebough": "images/characters/grellan-polebough.webp",
+  "dorgra-thornpress": "images/characters/dorgra-thornpress.webp",
   "pella-knotbrake": "images/characters/pella-knotbrake.webp",
   "vaelis-pinwake": "images/characters/vaelis-pinwake.webp",
   "darnel-cratemark": "images/characters/darnel-cratemark.webp",

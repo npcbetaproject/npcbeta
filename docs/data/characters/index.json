@@ -1,5 +1,85 @@
 [
   {
+    "id": "grellan-polebough",
+    "name": "Grellan Polebough",
+    "ancestry": "Troll",
+    "role": "Court sedan bearer",
+    "subtitle": "A passenger under his protection",
+    "summary": "Grellan carries a royal court’s sedan and greets strangers with an amiable request to keep clear of its poles. He shelters a wounded envoy inside and refuses to surrender the passenger to attendants wearing the wrong household livery.",
+    "tableNote": "Lower your voice near the sedan, smile at newcomers and offer them the safer side of the courtyard. Say, “Good evening, friends. Fetch someone the envoy knows, would you? These helpful fellows have the wrong cuffs.”",
+    "personality": "Friendly and gently talkative, Grellan remembers passengers’ preferred routes and worries about jolting them on uneven stones. He gives strangers a chance to explain themselves, but becomes immovable when someone in his care is threatened.",
+    "motivations": "Deliver the envoy to a trusted physician without letting an urgent command override his promise of safe carriage. He wants the court to value his judgment as much as his strength.",
+    "adventureHook": "The envoy was struck on the road after witnessing a court official’s unlawful seizure of grain. Two of that official’s retainers have borrowed attendants’ coats and demand that Grellan carry the sedan to a private gate. Their cuffs bear an old household colour, and they cannot name the envoy’s physician. The party can fetch the physician from the hall, ask the envoy to identify a trusted escort or lead Grellan through the service passage while someone alerts the watch. He will accept any plan the conscious envoy agrees to. If someone forces the sedan door or attacks its passenger, Grellan sets it down behind him and defends it with a carrying pole. He stops when the threat withdraws and welcomes a peaceful explanation.",
+    "locationIds": [
+      "courtyard",
+      "great-hall",
+      "servants-passage"
+    ],
+    "locationFit": [
+      "Royal court courtyards",
+      "Noble household processional routes"
+    ],
+    "roleCategoryIds": [
+      "workers-services"
+    ],
+    "locationFitCategoryIds": [
+      "castles-estates"
+    ],
+    "tags": [
+      "ally",
+      "quest-giver"
+    ],
+    "imageAlt": "Friendly grey-green troll sedan bearer with a long nose, broad ears and two dark braids, wearing a rust court coat and cream shoulder padding while holding a smooth carrying pole in a royal courtyard.",
+    "slug": "grellan-polebough",
+    "group": "townsfolk",
+    "portraitKey": "grellan-polebough",
+    "portraitFit": "contain",
+    "image": "images/characters/grellan-polebough.webp",
+    "tokenImage": "images/tokens/grellan-polebough-token.webp",
+    "publishedAt": "2026-12-31T22:00:01-05:00"
+  },
+  {
+    "id": "dorgra-thornpress",
+    "name": "Dorgra Thornpress",
+    "ancestry": "Ogre",
+    "role": "Estate vineyard overseer",
+    "subtitle": "The untouched grafts",
+    "summary": "Dorgra oversees a noble estate’s vineyards and brusquely orders visitors off the planted rows. She releases trained boars into tenant plots, then offers the ruined families debt bargains that would give her their leases.",
+    "tableNote": "Inspect a vine before acknowledging visitors, then demand their business. Say, “Stay off the roots. If you have come to complain about the boars, bring a fence that will hold them.”",
+    "personality": "Hostile and exacting, Dorgra treats questions as challenges to work she believes no one else understands. She is fiercely proud of healthy vines and talks about tenant families as obstacles while carefully tending plants she grafted herself.",
+    "motivations": "Secure an estate vineyard where her landless kin can settle under a hereditary lease. Years of skilled service have earned her wages but no right to stay; she now intends to dispossess other families to win that security. Her cellar contracts fund two hired drovers, and her authority over the estate’s hunting boars lets her disguise planned destruction as stray-animal damage.",
+    "adventureHook": "A tenant asks why one grafted row stands untouched through three ruined plots. Dorgra ordered her drovers to spare the vines she grafted, betraying how precisely the boars are being directed. The next release is planned for the night before the court hears the tenants’ rent petition. The party can track the boars to the estate pen, compare their ear notches with the herd book or question a drover carrying feeding rattles and signed collection orders. Dorgra’s lease offers were prepared before the first attack. Her boars follow the familiar rattle back to their pen, letting the party divert them without killing them. Exposing the scheme to the estate steward can protect the leases; offering a lawful hearing for her kin may persuade her to surrender the orders and cancel the release. If the party opens the pen or removes her orders by force, she uses her pruning staff to drive them away.",
+    "locationIds": [
+      "farm",
+      "courtyard",
+      "great-hall"
+    ],
+    "locationFit": [
+      "Noble estate vineyards",
+      "Estate hunting pens",
+      "Court rent hearings"
+    ],
+    "roleCategoryIds": [
+      "workers-services",
+      "underworld"
+    ],
+    "locationFitCategoryIds": [
+      "castles-estates"
+    ],
+    "tags": [
+      "antagonist",
+      "quest-giver"
+    ],
+    "imageAlt": "Scowling ochre-skinned ogre vineyard overseer with black hair in a thick crown braid, wearing a moss-green work vest and burgundy sash while holding a long wooden pruning staff among a noble estate’s vine rows.",
+    "slug": "dorgra-thornpress",
+    "group": "townsfolk",
+    "portraitKey": "dorgra-thornpress",
+    "portraitFit": "contain",
+    "image": "images/characters/dorgra-thornpress.webp",
+    "tokenImage": "images/tokens/dorgra-thornpress-token.webp",
+    "publishedAt": "2026-12-31T22:00:00-05:00"
+  },
+  {
     "id": "pella-knotbrake",
     "name": "Pella Knotbrake",
     "ancestry": "Gnome",
