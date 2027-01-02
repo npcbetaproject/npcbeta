@@ -1,5 +1,85 @@
 [
   {
+    "id": "lenna-oakwedge",
+    "name": "Lenna Oakwedge",
+    "ancestry": "Human",
+    "role": "Caravan wheel chock carver",
+    "subtitle": "The wagon above the bend",
+    "summary": "Lenna carves wheel chocks beside a busy trade-road lay-by and welcomes travelers with cheerful advice about parking on its slope. She spots a loaded wagon creeping toward the bend while its driver is away fetching a replacement harness strap.",
+    "tableNote": "Offer a visitor the dry side of your bench and keep talking while checking the grain in a wooden wedge. Say, “Lovely to have company. Take that chock, would you? We have a wagon moving where nobody ought to be standing.”",
+    "personality": "Friendly and eager to make herself useful, Lenna remembers regular drivers by their wagons and offers newcomers the same practical attention. When a load starts moving, she gives clear instructions without scolding anyone for the mistake.",
+    "motivations": "Keep the lay-by safe, earn an honest living from durable work and make sure an unattended wagon does not injure the travelers coming up the road.",
+    "adventureHook": "Lenna asks the party to clear people from the wagon’s path while she brings a pair of broad oak chocks. A split old wedge has worked free on the wet stones, and the loaded wagon is moving slowly enough to secure if someone helps control it from the side. The party can warn the traffic below, bring the driver back from the saddler’s cart or help transfer the heaviest sacks onto a second wagon once the wheels are held. Lenna knows which level patch will take the load safely and lends her spare wedges without asking for payment first. Afterward she offers the party a fitted pair and asks them to tell the caravan master which worn chocks need replacing.",
+    "locationIds": [
+      "roadside-campsite",
+      "caravanserai"
+    ],
+    "locationFit": [
+      "Trade-road wagon lay-bys",
+      "Caravan stopping places"
+    ],
+    "roleCategoryIds": [
+      "merchants-crafters"
+    ],
+    "locationFitCategoryIds": [
+      "roads-travel"
+    ],
+    "tags": [
+      "merchant",
+      "quest-giver"
+    ],
+    "imageAlt": "Smiling brown-skinned human wheel chock carver with a long silver braid and red wool cap, wearing a mustard work coat and dark green apron while holding a broad oak wedge at a trade-road bench.",
+    "slug": "lenna-oakwedge",
+    "group": "townsfolk",
+    "portraitKey": "lenna-oakwedge",
+    "portraitFit": "contain",
+    "image": "images/characters/lenna-oakwedge.webp",
+    "tokenImage": "images/tokens/lenna-oakwedge-token.webp",
+    "publishedAt": "2027-01-01T22:00:01-05:00"
+  },
+  {
+    "id": "selnar-wreckmere",
+    "name": "Selnar Wreckmere",
+    "ancestry": "Human",
+    "role": "Trade-road salvage claimant",
+    "subtitle": "A rescue with no passengers",
+    "summary": "Selnar buys claims to wrecked trade-road wagons and treats visitors as another interruption to his cargo tally. He stages false rescue calls to lure dead teamsters into hauling his salvage, pretending that living travelers are trapped beneath the loads.",
+    "tableNote": "Finish counting a bundle before looking up, name the claim price and return to the work. Say, “If that is your wagon, show me the mark. If you have come to ask about the night crew, their work is already paid for.”",
+    "personality": "Indifferent and strictly transactional, Selnar answers grief and curiosity with the same brief demand for proof of ownership. He calls the ghosts his crew and dismisses their questions about the missing passengers as a delay in recovering goods.",
+    "motivations": "Recover valuable cargo without paying living haulers. He has learned that the teamsters who died on this road still answer calls to rescue travelers, and uses names from old passenger lists to make his invented emergencies convincing. He treats their generosity as equipment he is entitled to use.",
+    "adventureHook": "At a trade-road stopping place, a teamster’s ghost asks why none of the people she helps rescue ever reaches the shrine for shelter. Selnar hides ordinary cargo behind canvas screens and calls for the ghosts to lift it from supposedly trapped passengers. Tonight he intends to stage another call beside a washed-out ford, where the hauling could pull a real wagon into the water. The party can watch him prepare the empty passenger space, question a porter told to keep the screens closed or compare the names he calls with the old passenger list in his claim chest. Bringing a named traveler’s living relative to speak with the ghosts exposes the deception. The spirits are free to stop helping once they learn the truth; they can also assist the party in moving the genuine wagon to safety. Selnar offers a share of his recovery fee for silence and orders his porters to pack before the witnesses arrive.",
+    "locationIds": [
+      "roadside-campsite",
+      "wayside-shrine",
+      "caravanserai"
+    ],
+    "locationFit": [
+      "Trade-road recovery yards",
+      "Caravan stopping places",
+      "Roadside memorial shrines"
+    ],
+    "roleCategoryIds": [
+      "workers-services",
+      "scholars-magic",
+      "underworld"
+    ],
+    "locationFitCategoryIds": [
+      "roads-travel"
+    ],
+    "tags": [
+      "antagonist",
+      "merchant"
+    ],
+    "imageAlt": "Reserved pale-skinned human salvage claimant with short ash-brown hair and a close grey beard, wearing an indigo coat and brown leather hauling harness while holding an iron recovery hook beside covered trade-road wagons.",
+    "slug": "selnar-wreckmere",
+    "group": "townsfolk",
+    "portraitKey": "selnar-wreckmere",
+    "portraitFit": "contain",
+    "image": "images/characters/selnar-wreckmere.webp",
+    "tokenImage": "images/tokens/selnar-wreckmere-token.webp",
+    "publishedAt": "2027-01-01T22:00:00-05:00"
+  },
+  {
     "id": "grellan-polebough",
     "name": "Grellan Polebough",
     "ancestry": "Troll",
